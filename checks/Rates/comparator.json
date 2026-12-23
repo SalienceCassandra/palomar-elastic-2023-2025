@@ -1,0 +1,32 @@
+{
+  "challenge_module": "RatesChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Archive.Cost.rounded_seconds",
+    "Archive.Cost.positive_phase",
+    "Archive.Cost.afterLarger",
+    "Archive.Cost.flatImpossible",
+    "Archive.Cost.band",
+    "Archive.Cost.firstPrintedIndex",
+    "Archive.Cost.aboveFromFive",
+    "Archive.Cost.cubeAtTwo",
+    "Archive.Cost.logdetPrinted",
+    "Archive.Cost.modulation",
+    "Elastic.EarlyView.septemberScale",
+    "Elastic.EarlyView.septemberBand",
+    "Elastic.EarlyView.septemberDerivative",
+    "Elastic.EarlyView.septemberOrder",
+    "Elastic.EarlyView.septemberClamp",
+    "Elastic.EarlyView.septemberClampedScale",
+    "Elastic.EarlyView.septemberClampedOrder",
+    "Archive.LogScale.curvatureFailure",
+    "Archive.LogScale.amplitudeAtZero",
+    "Archive.LogScale.susceptibilityFailure"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

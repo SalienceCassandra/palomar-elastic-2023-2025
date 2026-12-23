@@ -1,0 +1,287 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: Elastic Mathematics / changes of scale, gaps and runtime models
+  description: These statements examine analytic growth formulas and discrete thresholds. They include
+    clamped logarithmic modulation, derivative signs, unit conversions under explicit rounding assumptions
+    and implications of an inequality for gaps.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CA
+  msc2020:
+  - 26A48
+sources:
+- title: Elastic Mathematics conversation and manuscript records for Rates
+  location: Private archive of Cassandra Gustafson, 2023, 2024, 2025. See alignment for each record
+    prefix and source line, and declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant
+    drafts, code and retrieved text. Dates of retrieval may differ from composition dates. A message
+    role does not establish authorship of quoted content.
+related_formalizations:
+- id: Elastic-Archive-Lean.zip, private source review, 23 December 2026
+  relationship: builds-on
+  note: The 14 prior Lean modules supplied proof blocks for this development. The submitted Solution
+    preserves their statements and proofs. The current work groups them under audited challenge modules.
+    The declaration map lists original module names and block hashes. The archive review was retrospective.
+    It is separate from the 2023–2025 mathematical sources.
+status:
+  scope: The real formulas use exact arithmetic. They are mathematical checks on written expressions,
+    with no certification of measured execution, complexity class separation or performance of machine
+    learning.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Archive.Cost.rounded_seconds
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.Cost.positive_phase
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.Cost.afterLarger
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.Cost.flatImpossible
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.Cost.band
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.Cost.firstPrintedIndex
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.Cost.aboveFromFive
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.Cost.cubeAtTwo
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.Cost.logdetPrinted
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.Cost.modulation
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Elastic.EarlyView.septemberScale
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Elastic.EarlyView.septemberBand
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Elastic.EarlyView.septemberDerivative
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Elastic.EarlyView.septemberOrder
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Elastic.EarlyView.septemberClamp
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Elastic.EarlyView.septemberClampedScale
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Elastic.EarlyView.septemberClampedOrder
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.LogScale.curvatureFailure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.LogScale.amplitudeAtZero
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+  - declaration: Archive.LogScale.susceptibilityFailure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Rates/comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions
+      were not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include
+      contributions from the user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical
+      steps into Lean, check proofs and counterexamples, and report mismatches with the historical
+      text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions.
+    OpenAI models supplied substantial mathematical text, statement extraction, Lean translations,
+    proof scripts, explanatory prose and packaging. The project attribution does not imply human authorship
+    of each passage.
+fidelity:
+  divergences: The real formulas use exact arithmetic. They are mathematical checks on written expressions,
+    with no certification of measured execution, complexity class separation or performance of machine
+    learning. The mathematical statements originate in model-assisted discussions and document extracts.
+    A challenge states only the particular proposition checked. A counterexample is evidence against
+    the tested implication. Diagnostics and conditional results retain explicit premises. No claim
+    of originality or general validity of the full manuscripts is made.
+review:
+  status: unchecked
+  notes: No independent human peer review or Palomar editorial decision is asserted. The original
+    source-to-Lean interpretation requires reader judgment.
+alignment:
+  statements:
+  - source: Original record and line references aaa2771e:11; aaa2771e:24; aaa299a6:151. See RatesChallenge.lean
+      line 54.
+    lean: Archive.Cost.rounded_seconds
+    module: Solution
+    status: proved
+    note: If the time and ratio are rounded to hundredths and factor means basic time divided by elastic
+      time, the inferred duration lies between 0.999999 and 1.000001 seconds. Rounded hours can show
+      0.00. This does not validate elapsed measurements.
+  - source: Original record and line references aaa2bef7:34. See RatesChallenge.lean line 61.
+    lean: Archive.Cost.positive_phase
+    module: Solution
+    status: proved
+    note: For the printed defaults and zero-based epochs 0 through 49, the multiplier is 1 at 0 and
+      strictly above 1 thereafter, at most 1.1. This is a scalar calculation. It gives no performance
+      measurement.
+  - source: Original record and line references 8d196a82:8; 9d2a4a2c:8; a26e9392:8. See RatesChallenge.lean
+      line 66.
+    lean: Archive.Cost.afterLarger
+    module: Solution
+    status: proved
+    note: Write b=d_G(f,g) and a=d_G(Tf,Tg). For b>0 and 0<ε<1 the printed b≤(1−ε)a forces a>b. This
+      contradicts a contraction reading in that range. The text gives no ε range. The direction has
+      been preserved.
+  - source: Original record and line references 8d196a82:8; 9d2a4a2c:8; a26e9392:8. See RatesChallenge.lean
+      line 72.
+    lean: Archive.Cost.flatImpossible
+    module: Solution
+    status: proved
+    note: With ε≥1, nonnegative output gap and positive input gap, the displayed inequality is impossible.
+  - source: Original record and line references b4e16fc5:17. See RatesChallenge.lean line 77.
+    lean: Archive.Cost.band
+    module: Solution
+    status: proved
+    note: Use ε=0.1 and ω=0.5 from line 43. Interpreting log and sin over the reals bounds every sample
+      between 0.9·2ⁿ and 1.1·2ⁿ.
+  - source: Original record and line references b4e16fc5:38. See RatesChallenge.lean line 81.
+    lean: Archive.Cost.firstPrintedIndex
+    module: Solution
+    status: proved
+    note: The original test is false at 1 and 2 and true at 3. Even the unmodified base passes there
+      because 8<9. The branch condition alone cannot distinguish a growth-class change.
+  - source: Original record and line references b4e16fc5:39. See RatesChallenge.lean line 86.
+    lean: Archive.Cost.aboveFromFive
+    module: Solution
+    status: proved
+    note: Every integer n≥5 has runtime above n². This follows from the lower bound by induction.
+      The early break hides those values.
+  - source: Original record and line references 31cd4960:24. See RatesChallenge.lean line 90.
+    lean: Archive.Cost.cubeAtTwo
+    module: Solution
+    status: proved
+    note: This different program uses n³. At index 2 the displayed modulated value and the unmodified
+      4 are below 8.
+  - source: Original record and line references a7cd482e:25. See RatesChallenge.lean line 94.
+    lean: Archive.Cost.logdetPrinted
+    module: Solution
+    status: proved
+    note: The printed numbers differ by 0.0000000837. This rounds to 8.4×10⁻⁸. The matrices and execution
+      behind those numbers have not been independently reproduced.
+  - source: Original record and line references 46dbd032:26; 5793bdbe:26. See RatesChallenge.lean
+      line 100.
+    lean: Archive.Cost.modulation
+    module: Solution
+    status: proved
+    note: For T>0, the exact formula lies between T(1−|ε|) and T(1+|ε|) for every real frequency.
+      This check evaluates the relative size of the displayed formula only.
+  - source: Original record and line references 69f165ab, lines 157 and 175. Auxiliary result for
+      a check of those excerpts. See RatesChallenge.lean line 110.
+    lean: Elastic.EarlyView.septemberScale
+    module: Solution
+    status: proved
+    note: The unclamped positive branch has an exact multiplicative scaling period.
+  - source: Original record and line references 69f165ab, lines 157 and 175. Auxiliary result for
+      a check of those excerpts. See RatesChallenge.lean line 117.
+    lean: Elastic.EarlyView.septemberBand
+    module: Solution
+    status: proved
+    note: The unclamped positive branch stays within its specified relative band.
+  - source: Original record and line references 69f165ab, lines 157 and 175. Auxiliary result for
+      a check of those excerpts. See RatesChallenge.lean line 123.
+    lean: Elastic.EarlyView.septemberDerivative
+    module: Solution
+    status: proved
+    note: An explicit positive lower bound applies to the derivative of the unclamped function.
+  - source: Original record and line references 69f165ab, lines 157 and 175. Auxiliary result for
+      a check of those excerpts. See RatesChallenge.lean line 129.
+    lean: Elastic.EarlyView.septemberOrder
+    module: Solution
+    status: proved
+    note: The unclamped function strictly preserves order on the positive half-line.
+  - source: Original record and line references 69f165ab:157. See RatesChallenge.lean line 135.
+    lean: Elastic.EarlyView.septemberClamp
+    module: Solution
+    status: proved
+    note: With the call-site constants on line 175, log(max(T,1)) is zero for T≤1, so the output is
+      T. The clamp is retained.
+  - source: Original record and line references 69f165ab:157. See RatesChallenge.lean line 141.
+    lean: Elastic.EarlyView.septemberClampedScale
+    module: Solution
+    status: proved
+    note: For T≥1, multiplying the input by exp(5π/2) adds 2π to the phase and multiplies the output
+      by that same scale. The test preserves the clamp and its domain.
+  - source: Original record and line references 69f165ab:157. See RatesChallenge.lean line 148.
+    lean: Elastic.EarlyView.septemberClampedOrder
+    module: Solution
+    status: proved
+    note: For these call-site constants, all positive real inputs retain their strict ordering. This
+      is an analytical check of the formula. The recorded execution reset is a separate issue.
+  - source: Original record and line references a91995fa:8. See RatesChallenge.lean line 159.
+    lean: Archive.LogScale.curvatureFailure
+    module: Solution
+    status: proved
+    note: For α=β=ω=1 and ε=0, T(n)=n is continuous and strictly increasing. In the coordinate u=log
+      n the second derivative of exp(u) at log 2 equals 2. The given right side there equals −1/2.
+  - source: Original record and line references a91995fa:15. See RatesChallenge.lean line 166.
+    lean: Archive.LogScale.amplitudeAtZero
+    module: Solution
+    status: proved
+    note: A check of the inner derivative at the requested zero-amplitude limit gives 3/2. Differentiating
+      sin(εt) introduces the factor t. This is an intermediate computation, distinct from the asserted
+      equality.
+  - source: Original record and line references a91995fa:15. See RatesChallenge.lean line 171.
+    lean: Archive.LogScale.susceptibilityFailure
+    module: Solution
+    status: proved
+    note: Take α=β=ω=1, n=2, ε=0. The left side is 3/2 by differentiation under the integral. The
+      printed expression gives 1, since it integrates cos(0) without the missing t factor.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.
