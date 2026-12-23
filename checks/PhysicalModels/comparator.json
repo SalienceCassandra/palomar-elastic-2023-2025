@@ -1,0 +1,24 @@
+{
+  "challenge_module": "PhysicalModelsChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Archive.Continuum.nonzero_first_order",
+    "Archive.Continuum.balanced",
+    "Archive.Continuum.definition_and_conservation_insufficient",
+    "Archive.Continuum.compatible_profile",
+    "Elastic.YangMills.gap_order",
+    "Elastic.YangMills.june_example",
+    "Elastic.YangMills.gershgorin",
+    "Elastic.YangMills.conditional_nonzero",
+    "Elastic.YangMills.conditional_limit",
+    "Elastic.YangMills.reported_hours",
+    "Elastic.YangMills.reported_memory",
+    "Elastic.YangMills.plot_can_decrease"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

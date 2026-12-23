@@ -1,0 +1,222 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: Elastic Mathematics / finite spectral estimates and continuum hypotheses
+  description: This supplement examines finite matrix and scalar computations, consequences of a posited
+    uniform bound, and examples testing which continuum conclusions follow from local conservation.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math-ph
+  msc2020:
+  - 81T25
+sources:
+- title: Elastic Mathematics conversation and manuscript records for PhysicalModels
+  location: Private archive of Cassandra Gustafson, 2023, 2024. See alignment for each record prefix
+    and source line, and declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant
+    drafts, code and retrieved text. Dates of retrieval may differ from composition dates. A message
+    role does not establish authorship of quoted content.
+related_formalizations:
+- id: Elastic-Archive-Lean.zip, private source review, 23 December 2026
+  relationship: builds-on
+  note: The 14 prior Lean modules supplied proof blocks for this development. The submitted Solution
+    preserves their statements and proofs. The current work groups them under audited challenge modules.
+    The declaration map lists original module names and block hashes. The archive review was retrospective.
+    It is separate from the 2023–2025 mathematical sources.
+status:
+  scope: No construction of a quantum field theory or proof of a Yang–Mills mass gap is claimed. A
+    uniform lower bound appears only as a hypothesis. The continuum examples test a specified residual
+    as a positive parameter approaches zero.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Archive.Continuum.nonzero_first_order
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Archive.Continuum.balanced
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Archive.Continuum.definition_and_conservation_insufficient
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Archive.Continuum.compatible_profile
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Elastic.YangMills.gap_order
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Elastic.YangMills.june_example
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Elastic.YangMills.gershgorin
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Elastic.YangMills.conditional_nonzero
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Elastic.YangMills.conditional_limit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Elastic.YangMills.reported_hours
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Elastic.YangMills.reported_memory
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+  - declaration: Elastic.YangMills.plot_can_decrease
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/PhysicalModels/comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions
+      were not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include
+      contributions from the user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical
+      steps into Lean, check proofs and counterexamples, and report mismatches with the historical
+      text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions.
+    OpenAI models supplied substantial mathematical text, statement extraction, Lean translations,
+    proof scripts, explanatory prose and packaging. The project attribution does not imply human authorship
+    of each passage.
+fidelity:
+  divergences: No construction of a quantum field theory or proof of a Yang–Mills mass gap is claimed.
+    A uniform lower bound appears only as a hypothesis. The continuum examples test a specified residual
+    as a positive parameter approaches zero. The mathematical statements originate in model-assisted
+    discussions and document extracts. A challenge states only the particular proposition checked.
+    A counterexample is evidence against the tested implication. Diagnostics and conditional results
+    retain explicit premises. No claim of originality or general validity of the full manuscripts
+    is made.
+review:
+  status: unchecked
+  notes: No independent human peer review or Palomar editorial decision is asserted. The original
+    source-to-Lean interpretation requires reader judgment.
+alignment:
+  statements:
+  - source: Original record and line references 25965c2c, lines 16–21. Auxiliary result for a check
+      of those excerpts. See PhysicalModelsChallenge.lean line 53.
+    lean: Archive.Continuum.nonzero_first_order
+    module: Solution
+    status: proved
+    note: A first order residual cannot be quadratically small on the positive side of zero.
+  - source: Original record and line references 25965c2c, lines 9 and 16–21. Auxiliary result for
+      a check of those excerpts. See PhysicalModelsChallenge.lean line 58.
+    lean: Archive.Continuum.balanced
+    module: Solution
+    status: proved
+    note: The exponential density and linear spatial flux solve the balance equality.
+  - source: Original record and line references 25965c2c:17. See PhysicalModelsChallenge.lean line
+      66.
+    lean: Archive.Continuum.definition_and_conservation_insufficient
+    module: Solution
+    status: proved
+    note: For the diagnostic take one spatial variable and T→0⁺ at a fixed point. N=exp(t), J=−x exp(t),
+      F=0 satisfy conservation. At t=0 the residual is −T and is not O(T²). This leaves the unspecified
+      master equation unresolved.
+  - source: Original record and line references 25965c2c:17. See PhysicalModelsChallenge.lean line
+      77.
+    lean: Archive.Continuum.compatible_profile
+    module: Solution
+    status: proved
+    note: For contrast the same flow with F=T(N²/2−N) has zero residual. Both profiles are tests of
+      missing information. Neither is an archived choice.
+  - source: Original record and line references 0fa8c86b:53; 71fcb210:50; be6e68eb:53. See PhysicalModelsChallenge.lean
+      line 98.
+    lean: Elastic.YangMills.gap_order
+    module: Solution
+    status: proved
+    note: Only the implication from the preceding strict ordering is checked. Positivity of the difference
+      is exactly that ordering. The argument already presumes the existence of a first excited energy
+      above the vacuum.
+  - source: Original record and line references 0fa8c86b:127; be6e68eb:127. See PhysicalModelsChallenge.lean
+      line 102.
+    lean: Elastic.YangMills.june_example
+    module: Solution
+    status: proved
+    note: The subtraction of the two printed decimals is correct. They are marked approximate in the
+      preceding line.
+  - source: Original record and line references 3ac1f976:239; 3b38bcc3:274; 40f09cd5:274; 80a0ab15:274;
+      a71fe150:92; aaa2d938:94; bbfd29b1:89; d35abf7f:274; filejuly:238. See PhysicalModelsChallenge.lean
+      line 107.
+    lean: Elastic.YangMills.gershgorin
+    module: Solution
+    status: proved
+    note: Lean starts from the displayed finite complex eigenvector equation with a nonzero vector.
+      A coordinate of maximum modulus provides one containing disc. No pairing of ordered eigenvalues
+      with particular discs follows.
+  - source: Original record and line references 3ac1f976:273; 3b38bcc3:308; 40f09cd5:308; 80a0ab15:308;
+      aaa2d938:117; d35abf7f:308. See PhysicalModelsChallenge.lean line 113.
+    lean: Elastic.YangMills.conditional_nonzero
+    module: Solution
+    status: proved
+    note: With strictly positive spacing and C, the displayed lower bound would indeed imply positivity.
+      The premise itself is unresolved.
+  - source: Original record and line references 3ac1f976:279; 3b38bcc3:314; 40f09cd5:314; 80a0ab15:314;
+      aaa2d938:121; d35abf7f:314; filejuly:277. See PhysicalModelsChallenge.lean line 118.
+    lean: Elastic.YangMills.conditional_limit
+    module: Solution
+    status: proved
+    note: For positive spacings tending to zero and a single positive C, the asserted estimate forces
+      the gap to grow beyond every finite bound in the units displayed. This conditional calculation
+      leaves the estimate and the physical continuum limit open.
+  - source: Original record and line references 03ee3407:185; 0b0ccc2c:77; 144b299f:6; 283a5949:70;
+      38dd00dd:29; 3aabec7d:37; 3ac1f976:362; 3b38bcc3:397; 40f09cd5:397; 4aaabadb:72; 4dc94400:69;
+      53d0a72a:185; 63761daf:69; 80a0ab15:397; 979236e9:178; a104c500:144; aaa2d938:139; bbfd29b1:126;
+      c6b4536f:72; d35abf7f:397; d8ed3b10:185; e7fc70cd:34; e9497965:73; ffc02542:185; file2024:70.
+      See PhysicalModelsChallenge.lean line 125.
+    lean: Elastic.YangMills.reported_hours
+    module: Solution
+    status: proved
+    note: All four printed hours are smaller in the numerical diagonalization column. Lean checks
+      the row comparisons only. Repeated tables are copies of the same four data rows.
+  - source: Original record and line references 03ee3407:185; 0b0ccc2c:77; 144b299f:6; 283a5949:70;
+      38dd00dd:29; 3aabec7d:37; 3ac1f976:362; 3b38bcc3:397; 40f09cd5:397; 4aaabadb:72; 4dc94400:69;
+      53d0a72a:185; 63761daf:69; 80a0ab15:397; 979236e9:178; a104c500:144; aaa2d938:139; bbfd29b1:126;
+      c6b4536f:72; d35abf7f:397; d8ed3b10:185; e7fc70cd:34; e9497965:73; ffc02542:185; file2024:70.
+      See PhysicalModelsChallenge.lean line 131.
+    lean: Elastic.YangMills.reported_memory
+    module: Solution
+    status: proved
+    note: All four printed GB entries are smaller in the numerical diagonalization column. Lean checks
+      the row comparisons only. Repeated tables are copies of the same four data rows.
+  - source: Original record and line references file2024:50. See PhysicalModelsChallenge.lean line
+      137.
+    lean: Elastic.YangMills.plot_can_decrease
+    module: Solution
+    status: proved
+    note: The first plot generator permits a decrease on the first two grid points, as Lean verifies
+      for the scalar formula. Its actual noise samples are missing. The caption supplies no quantitative
+      definition of stabilization.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.
