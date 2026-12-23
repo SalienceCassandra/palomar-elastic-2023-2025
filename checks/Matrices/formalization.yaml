@@ -1,0 +1,319 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: Elastic Mathematics / finite matrix claims and perturbations
+  description: Finite matrix tests include identities, singularity, uniqueness and rank. The counterexamples
+    specify a dimension and show why a proposed implication needs additional hypotheses.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.RA
+  msc2020:
+  - 15A18
+sources:
+- title: Elastic Mathematics conversation and manuscript records for Matrices
+  location: Private archive of Cassandra Gustafson, 2023. See alignment for each record prefix and
+    source line, and declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant
+    drafts, code and retrieved text. Dates of retrieval may differ from composition dates. A message
+    role does not establish authorship of quoted content.
+related_formalizations:
+- id: Elastic-Archive-Lean.zip, private source review, 23 December 2026
+  relationship: builds-on
+  note: The 14 prior Lean modules supplied proof blocks for this development. The submitted Solution
+    preserves their statements and proofs. The current work groups them under audited challenge modules.
+    The declaration map lists original module names and block hashes. The archive review was retrospective.
+    It is separate from the 2023–2025 mathematical sources.
+status:
+  scope: The examples test the exact algebraic conditions written in each statement. They do not establish
+    instability or failure of properly specified numerical algorithms.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Source23.trace_and_determinant
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.determinant_sum
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.det_and_inverse
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.residual_null
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.projection_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.cholesky_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.cholesky_necessity_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.equality_spectrum_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.qr_iteration_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.power_axis
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.determinant_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.cramer_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.rank_varies
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.transpose_product
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.determinant_product
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.determinant_guard
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.singular_perturbation
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.orthogonality_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.transpose_step_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.qr_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.lu_existence_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.lu_unique_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+  - declaration: Source23.product_rank
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Matrices/comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions
+      were not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include
+      contributions from the user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical
+      steps into Lean, check proofs and counterexamples, and report mismatches with the historical
+      text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions.
+    OpenAI models supplied substantial mathematical text, statement extraction, Lean translations,
+    proof scripts, explanatory prose and packaging. The project attribution does not imply human authorship
+    of each passage.
+fidelity:
+  divergences: The examples test the exact algebraic conditions written in each statement. They do
+    not establish instability or failure of properly specified numerical algorithms. The mathematical
+    statements originate in model-assisted discussions and document extracts. A challenge states only
+    the particular proposition checked. A counterexample is evidence against the tested implication.
+    Diagnostics and conditional results retain explicit premises. No claim of originality or general
+    validity of the full manuscripts is made.
+review:
+  status: unchecked
+  notes: No independent human peer review or Palomar editorial decision is asserted. The original
+    source-to-Lean interpretation requires reader judgment.
+alignment:
+  statements:
+  - source: Original record and line references 2df4550b:31; 2df4550b:56. See MatricesChallenge.lean
+      line 37.
+    lean: Source23.trace_and_determinant
+    module: Solution
+    status: proved
+    note: With all eigenvalues of the realized matrix counted with algebraic multiplicity, the sum
+      equals the trace exactly. Lean uses the roots over an algebraically closed field. No new tolerance
+      for ambiguous eigenvalues is derived.
+  - source: Original record and line references fcb88662:30. See MatricesChallenge.lean line 43.
+    lean: Source23.determinant_sum
+    module: Solution
+    status: proved
+    note: No fixed finite sum tolerance works for all matrices. With A=B=(δ+1)I in size two, the discrepancy
+      equals 2(δ+1)² and exceeds δ. Allowing a tolerance chosen after seeing A and B would require
+      a stated rule.
+  - source: Original record and line references fcb88662:50. See MatricesChallenge.lean line 49.
+    lean: Source23.det_and_inverse
+    module: Solution
+    status: proved
+    note: Every invertible real realization times its actual inverse gives identity exactly. The source
+      states invertibility for this property.
+  - source: Original record and line references 9e383127:16. See MatricesChallenge.lean line 54.
+    lean: Source23.residual_null
+    module: Solution
+    status: proved
+    note: With the one-entry identity and tolerance one the proposed null set contains 1 and excludes
+      1+1. It need not be a linear space, so the basis and dimension steps cannot be used as stated.
+  - source: Original record and line references 8d1ae5b8:41. See MatricesChallenge.lean line 60.
+    lean: Source23.projection_failure
+    module: Solution
+    status: proved
+    note: On the full real line for input zero, both zero and one meet a unit tolerance around the
+      exact projection, but only zero minimizes distance. This refutes the inference that every allowed
+      output is a minimizer.
+  - source: Original record and line references 5789a825:30. See MatricesChallenge.lean line 65.
+    lean: Source23.cholesky_failure
+    module: Solution
+    status: proved
+    note: For scalar one and tolerance 1/4, the two positive choices 1 and 1.1 both give acceptable
+      squares.
+  - source: Original record and line references 5789a825:26. See MatricesChallenge.lean line 71.
+    lean: Source23.cholesky_necessity_failure
+    module: Solution
+    status: proved
+    note: With a unit error allowance, the scalar zero is within one of the square of the positive
+      scalar one. Existence with the stated tolerance cannot require strict positive definiteness.
+  - source: Original record and line references f4c89e4a:55. See MatricesChallenge.lean line 76.
+    lean: Source23.equality_spectrum_failure
+    module: Solution
+    status: proved
+    note: Take the zero matrix of size two and apply EN(x)=x+1 to each entry. Zero is an eigenvalue
+      before the map. One is not an eigenvalue afterward, as the characteristic determinant there
+      is −1.
+  - source: Original record and line references 424f8c01:25. See MatricesChallenge.lean line 84.
+    lean: Source23.qr_iteration_failure
+    module: Solution
+    status: proved
+    note: The symmetric exchange matrix admits Q=A, R=I. Repeating this exact QR step gives A again.
+      Both diagonal entries remain zero while the determinant is −1, so zero is not an eigenvalue.
+  - source: Original record and line references f2cb72e2:26. See MatricesChallenge.lean line 91.
+    lean: Source23.power_axis
+    module: Solution
+    status: proved
+    note: For diag(2,1), the second coordinate vector is fixed by every normalized product. Its reported
+      value is always one, never the unique dominant value two. The source omits a condition on the
+      starting vector.
+  - source: Original record and line references aff38d83:43; f4c89e4a:59. See MatricesChallenge.lean
+      line 101.
+    lean: Source23.determinant_failure
+    module: Solution
+    status: proved
+    note: Apply EN(x)=x+1 entrywise to the zero matrix of size two. The resulting all-ones matrix
+      has determinant zero whereas EN of the original determinant is one. The claimed transport of
+      the spectrum is unsupported.
+  - source: Original record and line references aff38d83:45. See MatricesChallenge.lean line 107.
+    lean: Source23.cramer_failure
+    module: Solution
+    status: proved
+    note: In the single equation 1·x=2 with EN(t)=t+1, the displayed quotient is 3/2. It fails even
+      though both denominators are nonzero. This tests the stated equation with the already elastic
+      entries as coefficients.
+  - source: Original record and line references 693645a3:58. See MatricesChallenge.lean line 113.
+    lean: Source23.rank_varies
+    module: Solution
+    status: proved
+    note: A single entry ranging from −1 to 1 permits both the zero and identity matrices, which have
+      different ranks.
+  - source: Original record and line references 5e1c9833:27. See MatricesChallenge.lean line 119.
+    lean: Source23.transpose_product
+    module: Solution
+    status: proved
+    note: For each concrete square matrix pair the transposed product equals the reverse product of
+      transposes exactly.
+  - source: Original record and line references 5e1c9833:62. See MatricesChallenge.lean line 124.
+    lean: Source23.determinant_product
+    module: Solution
+    status: proved
+    note: Ordinary determinant multiplication holds for every concrete square pair, including each
+      pair of realized perturbations. No additional numerical error estimate is proved.
+  - source: Original record and line references 12cf9ef5:25. See MatricesChallenge.lean line 129.
+    lean: Source23.determinant_guard
+    module: Solution
+    status: proved
+    note: If the absolute change in determinant is bounded strictly below the magnitude of the original
+      determinant, a zero perturbed determinant contradicts the strict bound.
+  - source: Original record and line references 12cf9ef5:9. See MatricesChallenge.lean line 134.
+    lean: Source23.singular_perturbation
+    module: Solution
+    status: proved
+    note: An invertible one-entry matrix [1] permits [0] within radius one. The property as stated
+      lacks the determinant condition used later in the proof.
+  - source: Original record and line references 12cf9ef5:49. See MatricesChallenge.lean line 140.
+    lean: Source23.orthogonality_failure
+    module: Solution
+    status: proved
+    note: The proposed same-radius bound fails already for a scalar. Replacing 1 by 1.1 changes the
+      squared norm by 0.21, exceeding 0.1.
+  - source: Original record and line references 5e1c9833:33. See MatricesChallenge.lean line 145.
+    lean: Source23.transpose_step_failure
+    module: Solution
+    status: proved
+    note: The transpose only covers the second factor on the printed right side. Take the first perturbed
+      matrix with only upper-right entry one and the second equal to identity. Their two sides differ
+      at that entry.
+  - source: Original record and line references 22f114d6:39; c6a9b5a6:33. See MatricesChallenge.lean
+      line 150.
+    lean: Source23.qr_failure
+    module: Solution
+    status: proved
+    note: A full-rank one-entry matrix [1] is both [1][1] and [−1][−1]. Each first factor is orthonormal,
+      each second factor upper triangular. No diagonal sign convention is stated.
+  - source: Original record and line references 14a65225:29. See MatricesChallenge.lean line 155.
+    lean: Source23.lu_existence_failure
+    module: Solution
+    status: proved
+    note: The one-entry zero matrix has exact factors L=[1] and U=[0]. Its only leading principal
+      minor vanishes. This refutes necessity.
+  - source: Original record and line references 14a65225:33. See MatricesChallenge.lean line 159.
+    lean: Source23.lu_unique_failure
+    module: Solution
+    status: proved
+    note: With A=[1], L=[1] and permitted error 0.1, both U=[1] and U=[1.1] meet the band. The example
+      distinguishes permitted residuals from exact LU uniqueness.
+  - source: Original record and line references 7fd8938c:54. See MatricesChallenge.lean line 164.
+    lean: Source23.product_rank
+    module: Solution
+    status: proved
+    note: Each realized real matrix product has rank bounded by both ranks. The proof supplies the
+      exact inequality for every realization, without estimating a separate tolerance.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.

@@ -1,0 +1,35 @@
+{
+  "challenge_module": "MatricesChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Source23.trace_and_determinant",
+    "Source23.determinant_sum",
+    "Source23.det_and_inverse",
+    "Source23.residual_null",
+    "Source23.projection_failure",
+    "Source23.cholesky_failure",
+    "Source23.cholesky_necessity_failure",
+    "Source23.equality_spectrum_failure",
+    "Source23.qr_iteration_failure",
+    "Source23.power_axis",
+    "Source23.determinant_failure",
+    "Source23.cramer_failure",
+    "Source23.rank_varies",
+    "Source23.transpose_product",
+    "Source23.determinant_product",
+    "Source23.determinant_guard",
+    "Source23.singular_perturbation",
+    "Source23.orthogonality_failure",
+    "Source23.transpose_step_failure",
+    "Source23.qr_failure",
+    "Source23.lu_existence_failure",
+    "Source23.lu_unique_failure",
+    "Source23.product_rank"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
