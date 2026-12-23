@@ -1,0 +1,570 @@
+version: v0.4
+project:
+  name: Further results on Elastic Mathematics, 2023–2025
+  description: A closed real interval distributes over all pairs of closed real addends under attainable-value
+    arithmetic exactly when it is a singleton. Companion results characterize a common meeting of four
+    exponential spirals, compare a continuous tuning parameter with the recorded finite slider, and test
+    the consistency of reported trace sums.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CA
+  - math.NA
+  msc2020:
+  - 65G40
+  - 26D05
+  - 26A48
+sources:
+- title: Associativity of pairwise interval addition
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-06, user role, aaa2322b, lines 249, 258, 279,
+    289–317, 632
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Uniqueness of the value versus bijectivity
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-07, user role, aaa2fa71, lines 34–37, 38–42,
+    49–50
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: The equivalence in the proposed elastic group
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-07, assistant role, 736fe667, lines 8–16, 27–30
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Two real arithmetic preservation equations
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-11, tool role, 5091a1bc, lines 1
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Real arithmetic rigidity in the assistant summary
+  type: other
+  location: Elastic Mathematics private archive, 2023-10-11, assistant role, 9a8eef42, lines 10–11, 12
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Finite Fibonacci observations
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-15, assistant role, 02b3912b, lines 34–44
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Elastic Fibonacci recurrence
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-15, assistant role, e2b1a009, lines 32–38
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Simultaneous equality for the four listed rates
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-15, user role, 76fa73e7, lines 6–11, 11
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Shape of the reported quadratic
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-16, user role, de0cf5b7, lines 35
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: First law as a differential condition
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-26, user role, cf607ffb, lines 1
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: First law as a differential condition
+  type: other
+  location: Elastic Mathematics private archive, 2023-12-26, user role, 7245c837, lines 1
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Pointwise upper bound and quantifier order
+  type: other
+  location: Elastic Mathematics private archive, 2024-06-11, user role, 8ad98fbb, lines 25–29
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Critical time formula
+  type: other
+  location: Elastic Mathematics private archive, 2024-06-21, user role, d6f37c2f, lines 4
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: An unfixed density offset
+  type: other
+  location: Elastic Mathematics private archive, 2024-08-16, assistant role, 4b4e9de1, lines 27–33
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Phase on the twenty samples
+  type: other
+  location: Elastic Mathematics private archive, 2024-11-18, user role, 650b0294, lines 14, 20–22, 21–22,
+    25–27, 80–84
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Radial colour normalization
+  type: other
+  location: Elastic Mathematics private archive, 2025-05-10, assistant role, fc4a83da, lines 4
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+- title: Series consistency at α=0
+  type: other
+  location: Elastic Mathematics private archive, 2025-09-17, assistant role, b0019f07, lines 18–19, 24–25,
+    30–31, 55–60, 60, 70–71
+  relationship: adapts
+  note: Descriptive title supplied for this review. The role identifies a message in a user-directed conversation
+    and does not settle the authorship of pasted material.
+related_formalizations:
+- id: Elastic Mathematics, root Solution.lean in this repository
+  relationship: builds-on
+  note: The root project verifies exact attainable interval ranges. The proofs in this nested project
+    are independent and use the original definitions and standard Mathlib results directly.
+status:
+  scope: The review distinguishes the historical definitions from new consequences and counterexamples.
+    The 38 statements address separately stated questions. No claim of historical priority, novelty of
+    the classical interval laws or validity of an entire source manuscript is made.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: OriginalArithmetic.endpoint_identities
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.endpoint_example
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.distributive_inclusion
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.full_distributivity_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.unique_output_test
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.single_output
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.transported_laws_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.real_arithmetic_dichotomy
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.difference_law
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalArithmetic.displayed_quadratic
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.equal_radius_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.four_at_one_parameter
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.four_intersection_criterion
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.first_law_consequence
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: OriginalSpirals.second_law_consequence
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.all_products_equivalent
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.branches_agree
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.unobserved_successor
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.parameter_independent
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.pointwise_bound
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.FurtherReadings.free_offset
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.zeroSetting
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.phase
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.envelope
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.strictlyRises
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.logarithmicBand
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.smallIndices
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.outerIndices
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.switchingIndices
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.realEquality
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.stepCrossing
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.noGridEquality
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.TheChart.doubling
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.growth
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.printedPairs
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.reportedErrors
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.rmsOrder
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.SpiralTable.colourRange
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions were
+      not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include
+      contributions from the user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical steps
+      into Lean, check proofs and counterexamples, and report mismatches with the historical text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions.
+    OpenAI models supplied substantial mathematical text, statement extraction, Lean translations, proof
+    scripts, explanatory prose and packaging. The project attribution does not imply human authorship
+    of each passage.
+fidelity:
+  divergences: The original manuscripts include incomplete text extraction. Interpretations of ambiguous
+    arithmetic are explicitly separated. The four-arm result requires positive radii and one common real
+    parameter. The chart analysis uses real sin and log, with an ideal grid at exact hundredths, assuming zero as the lower bound. The trace-table
+    test assumes a common sequence of nonnegative trace powers at the two arguments for each pair. The
+    physical and statistical examples test only the printed mathematical inferences.
+review:
+  status: unchecked
+  notes: No independent human peer review. The author and maintainer attribution is subject to confirmation
+    before any publication.
+alignment:
+  statements:
+  - source: aaa2322b lines 249–249, aaa2322b lines 258–258, aaa2322b lines 279–279
+    lean: OriginalArithmetic.endpoint_identities
+    module: Solution
+    status: proved
+    note: The equality of both ordered coordinates follows by the corresponding real law. It does not
+      establish that the two computed products are in increasing order.
+  - source: aaa2322b lines 289–317
+    lean: OriginalArithmetic.endpoint_example
+    module: Solution
+    status: proved
+    note: For inputs [2,3] and [1,2] the matching endpoints give the printed sum [3,5] and product [2,6].
+  - source: aaa2322b lines 632–632
+    lean: OriginalArithmetic.distributive_inclusion
+    module: Solution
+    status: proved
+    note: Under the exact attainable-range semantics of the four-corner rule, A(B+C) lies inside AB+AC.
+      On the left the same multiplier occurs in both terms. On the right the two multipliers may differ.
+      This addresses a question in the passage.
+  - source: aaa2322b lines 632–632
+    lean: OriginalArithmetic.full_distributivity_iff
+    module: Solution
+    status: proved
+    note: For A=[l,u] the equality A(B+C)=AB+AC holds for every pair of closed real intervals B,C exactly
+      when l=u. Using B=[1,1] and C=[−1,−1], the left is {0}, but the right contains u−l. A singleton
+      multiplier restores equality. This is a new consequence of the recorded definitions.
+  - source: aaa2fa71 lines 34–37
+    lean: OriginalArithmetic.unique_output_test
+    module: Solution
+    status: proved
+    note: The condition under the heading only says that every input has exactly one output. The constant
+      zero map satisfies that sentence but misses 1 and identifies 0 with 1. This refutes sufficiency
+      of that sentence, without denying that bijectivity may be postulated independently.
+  - source: aaa2fa71 lines 49–50
+    lean: OriginalArithmetic.single_output
+    module: Solution
+    status: proved
+    note: Within the preceding single-valued function definition, two distinct outputs for the same input
+      are impossible. A relation with several values or several limiting values would be a separate interpretation.
+  - source: aaa2fa71 lines 38–42
+    lean: OriginalArithmetic.transported_laws_iff
+    module: Solution
+    status: proved
+    note: Assume the bijectivity named in the heading. The extraction drops operation symbols, but its
+      prose distinguishes addition from multiplication. Both preservation laws hold precisely when each
+      operation takes preimages under EN, uses the real operation and maps the result forward.
+  - source: 5091a1bc lines 1–1, 9a8eef42 lines 10–11
+    lean: OriginalArithmetic.real_arithmetic_dichotomy
+    module: Solution
+    status: proved
+    note: Taking the operations on both sides to be ordinary real operations forces EN to be identically
+      zero or the identity. This diagnostic concerns only that interpretation of the earlier extraction.
+      The two operations on a separate elastic codomain need not be the usual real operations. A nonzero map under
+      the ordinary operations preserves one, giving a real ring endomorphism. The zero branch is excluded by bijectivity.
+  - source: 9a8eef42 lines 12–12
+    lean: OriginalArithmetic.difference_law
+    module: Solution
+    status: proved
+    note: For a real-valued EN satisfying the printed addition law, apply it to x−y and y and subtract
+      EN(y).
+  - source: de0cf5b7 lines 35–35
+    lean: OriginalArithmetic.displayed_quadratic
+    module: Solution
+    status: proved
+    note: Taking its decimals exactly gives 0.0002(x−25)²+0.865. The minimum is 0.865, attained only at
+      25. This checks the polynomial itself.
+  - source: 76fa73e7 lines 11–11
+    lean: OriginalSpirals.equal_radius_iff
+    module: Solution
+    status: proved
+    note: For positive initial radii at a common real parameter, equality of radii is equivalent to equality
+      of log radius plus growth rate times parameter. This is an invertible calculation.
+  - source: 76fa73e7 lines 6–11
+    lean: OriginalSpirals.four_at_one_parameter
+    module: Solution
+    status: proved
+    note: The individual lines contain OCR damage. The diagnostic uses the explicit final exponential
+      law and the four readable rates 0.5, 0.75, 1.0 and 1.25. For positive initial radii a,b,c,d, equal
+      radii at a common real t require equal adjacent log differences and t=4(log a−log b), which also
+      suffice.
+  - source: 76fa73e7 lines 6–11
+    lean: OriginalSpirals.four_intersection_criterion
+    module: Solution
+    status: proved
+    note: For the same reading a unique shared real parameter exists exactly when ac=b² and bd=c². The
+      text leaves initial radii free. This does not assert simultaneous meeting for any particular plot
+      or test intersections at unequal turn parameters.
+  - source: cf607ffb lines 1–1, 7245c837 lines 1–1
+    lean: OriginalSpirals.first_law_consequence
+    module: Solution
+    status: proved
+    note: For differentiable real functions of real time, the printed derivative equality makes E_C−W
+      constant. No particular algorithmic energy or work has been supplied or verified.
+  - source: cf607ffb lines 1–1, 7245c837 lines 1–1
+    lean: OriginalSpirals.second_law_consequence
+    module: Solution
+    status: proved
+    note: For differentiable real entropy on the real line, the derivative sign implies monotonicity.
+      The sign itself remains a conjecture about the intended dynamics.
+  - source: 736fe667 lines 8–16
+    lean: Elastic.FurtherReadings.all_products_equivalent
+    module: Solution
+    status: proved
+    note: The definition quantifies over every pair. Choose b=e and use the right identity. Then a≈e for
+      every a. Symmetry and transitivity imply a≈b for all a,b. Conversely this one-class relation satisfies
+      the formula. The carrier itself can have many elements.
+  - source: 736fe667 lines 27–30
+    lean: Elastic.FurtherReadings.branches_agree
+    module: Solution
+    status: proved
+    note: As two real alternatives, δ+ω and δ−ω agree exactly at ω=0. A set-valued distance or a specified
+      choice of sign would be additional structure.
+  - source: 02b3912b lines 34–44
+    lean: Elastic.FurtherReadings.unobserved_successor
+    module: Solution
+    status: proved
+    note: No finite initial segment forces the next value of an unrestricted sequence. Keep all values
+      up to n+1 and choose the next value one larger than the predicted sum. This identifies the unproved
+      extension in the speculative proof.
+  - source: e2b1a009 lines 32–38
+    lean: Elastic.FurtherReadings.parameter_independent
+    module: Solution
+    status: proved
+    note: Under the displayed recurrence, any two parameter choices sharing the initial two terms give
+      identical sequences, by induction. This is conditional. The source assumes the recurrence and supplies
+      no argument from observed geometry that establishes it.
+  - source: 8ad98fbb lines 25–29
+    lean: Elastic.FurtherReadings.pointwise_bound
+    module: Solution
+    status: proved
+    note: The constant can depend on the motive and the index. If the displayed quantity has a finite
+      real value, the maximum of one and that value proves this scalar bound for each pair. This gives
+      no uniform bound or existence result for the underlying arithmetic objects.
+  - source: 4b4e9de1 lines 27–33
+    lean: Elastic.FurtherReadings.free_offset
+    module: Solution
+    status: proved
+    note: The printed equation compares gradients. In one real dimension, if C has derivative d, the function
+      kC plus a constant has derivative kd and can take any prescribed value at the selected point. A
+      value or boundary condition is required to fix the constant. This tests the inference from gradients
+      only.
+  - source: 650b0294 lines 20–22
+    lean: Elastic.TheChart.zeroSetting
+    module: Solution
+    status: proved
+    note: The initial slider value ε=0 on line 9 gives n³ for every input. It does not recover either
+      of the other growth laws.
+  - source: 650b0294 lines 14–14
+    lean: Elastic.TheChart.phase
+    module: Solution
+    status: proved
+    note: For each integer n from 1 through 20, n/10 lies strictly between zero and π. Every displayed
+      sine factor is positive.
+  - source: 650b0294 lines 21–22
+    lean: Elastic.TheChart.envelope
+    module: Solution
+    status: proved
+    note: On 1≤n≤20 and 0≤ε≤1, the blue value before logarithmic display lies in [n³,2n³]. The check uses
+      exact real arithmetic.
+  - source: 650b0294 lines 14–14
+    lean: Elastic.TheChart.strictlyRises
+    module: Solution
+    status: proved
+    note: Increasing ε strictly raises the blue input at each of the twenty listed integer n. No monotonicity
+      for n beyond the plotted range is claimed.
+  - source: 650b0294 lines 25–27
+    lean: Elastic.TheChart.logarithmicBand
+    module: Solution
+    status: proved
+    note: For 0≤ε≤1 the ordinate lies between log₂(n³) and log₂(n³)+1. The conversion uses the ratio of
+      natural logarithms.
+  - source: 650b0294 lines 20–22
+    lean: Elastic.TheChart.smallIndices
+    module: Solution
+    status: proved
+    note: At every ε in [0,1], the blue input is strictly above 2ⁿ on these eight indices.
+  - source: 650b0294 lines 20–22
+    lean: Elastic.TheChart.outerIndices
+    module: Solution
+    status: proved
+    note: At every ε in [0,1], the blue input is strictly below 2ⁿ at these ten indices.
+  - source: 650b0294 lines 20–22
+    lean: Elastic.TheChart.switchingIndices
+    module: Solution
+    status: proved
+    note: At n=10 and n=11, the blue input starts below 2ⁿ and ends above it as ε goes from zero to one.
+  - source: 650b0294 lines 20–22
+    lean: Elastic.TheChart.realEquality
+    module: Solution
+    status: proved
+    note: With ε free to vary over the real interval [0,1], equality occurs for some ε exactly at n=10
+      or 11. This continuous parameter is a separate diagnostic from the actual step size.
+  - source: 650b0294 lines 80–84
+    lean: Elastic.TheChart.stepCrossing
+    module: Solution
+    status: proved
+    note: For n=10, the order reverses between ε=0.02 and 0.03. For n=11, it reverses between 0.60 and
+      0.61. All four inequalities are strict.
+  - source: 650b0294 lines 80–84
+    lean: Elastic.TheChart.noGridEquality
+    module: Solution
+    status: proved
+    note: Among all 20×101 combinations with ε=i/100 and i from 0 through 100, no blue input equals 2ⁿ.
+      This concerns exact data values, independent of drawn interpolation and pixel resolution.
+  - source: d6f37c2f lines 4–4
+    lean: Elastic.TheChart.doubling
+    module: Solution
+    status: proved
+    note: For positive ε₀ the printed critical time gives (1+ε₀) raised to n_c equal to 2. The exponent
+      is real and need not be an integer. The base-two logarithm is the quotient of natural logs.
+  - source: b0019f07 lines 55–60
+    lean: Elastic.SpiralTable.growth
+    module: Solution
+    status: proved
+    note: When every trace power through degree ten is nonnegative, each term of the magnitude at 0.3
+      is at least 1.5 times its value at 0.2. This explicitly conditional check uses the same operator
+      at both arguments.
+  - source: b0019f07 lines 18–19, b0019f07 lines 24–25, b0019f07 lines 30–31
+    lean: Elastic.SpiralTable.printedPairs
+    module: Solution
+    status: proved
+    note: For nonnegative trace powers, these two series_RHS values cannot both be correct for a common
+      operator, even allowing half a unit in the sixth decimal. This tests that hypothesis and the assistant
+      table, without asserting that the original matrix has been recovered.
+  - source: b0019f07 lines 60–60
+    lean: Elastic.SpiralTable.reportedErrors
+    module: Solution
+    status: proved
+    note: Each of the six printed abs_diff numbers in lines 18–31 is below 10⁻⁷. This verifies the comparisons
+      only. It cannot authenticate the six underlying computations.
+  - source: b0019f07 lines 70–71
+    lean: Elastic.SpiralTable.rmsOrder
+    module: Solution
+    status: proved
+    note: In the three printed groups the RMSE entries strictly decrease from σ=0.6 to 1.0 and again to
+      1.4. This checks the ordering of table entries, without recovering the observations.
+  - source: fc4a83da lines 4–4
+    lean: Elastic.SpiralTable.colourRange
+    module: Solution
+    status: proved
+    note: For an observed value between distinct extrema the fraction lies in [0,1]. A constant array
+      has zero denominator. The formula supplies no fallback for that case.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.

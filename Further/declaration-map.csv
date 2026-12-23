@@ -1,0 +1,39 @@
+declaration,challenge_line,solution_line,review_keys,record_and_lines
+OriginalArithmetic.endpoint_identities,32,42,F006 F007 F008,"aaa2322b lines 249–249, aaa2322b lines 258–258, aaa2322b lines 279–279"
+OriginalArithmetic.endpoint_example,36,49,F009,aaa2322b lines 289–317
+OriginalArithmetic.distributive_inclusion,42,57,F011,aaa2322b lines 632–632
+OriginalArithmetic.full_distributivity_iff,45,63,F012,aaa2322b lines 632–632
+OriginalArithmetic.unique_output_test,51,88,F014,aaa2fa71 lines 34–37
+OriginalArithmetic.single_output,54,97,F016,aaa2fa71 lines 49–50
+OriginalArithmetic.transported_laws_iff,57,104,F015,aaa2fa71 lines 38–42
+OriginalArithmetic.real_arithmetic_dichotomy,63,124,F037 F038,"5091a1bc lines 1–1, 9a8eef42 lines 10–11"
+OriginalArithmetic.difference_law,68,145,F039,9a8eef42 lines 12–12
+OriginalArithmetic.displayed_quadratic,72,153,F055,de0cf5b7 lines 35–35
+OriginalSpirals.equal_radius_iff,86,184,F051,76fa73e7 lines 11–11
+OriginalSpirals.four_at_one_parameter,90,196,F049,76fa73e7 lines 6–11
+OriginalSpirals.four_intersection_criterion,99,208,F050,76fa73e7 lines 6–11
+OriginalSpirals.first_law_consequence,106,230,F057 F060,"cf607ffb lines 1–1, 7245c837 lines 1–1"
+OriginalSpirals.second_law_consequence,110,242,F058 F061,"cf607ffb lines 1–1, 7245c837 lines 1–1"
+Elastic.FurtherReadings.all_products_equivalent,121,256,F035,736fe667 lines 8–16
+Elastic.FurtherReadings.branches_agree,125,267,F036,736fe667 lines 27–30
+Elastic.FurtherReadings.unobserved_successor,127,272,F047,02b3912b lines 34–44
+Elastic.FurtherReadings.parameter_independent,130,282,F048,e2b1a009 lines 32–38
+Elastic.FurtherReadings.pointwise_bound,135,296,F065,8ad98fbb lines 25–29
+Elastic.FurtherReadings.free_offset,138,302,F068,4b4e9de1 lines 27–33
+Elastic.TheChart.zeroSetting,153,320,F073,650b0294 lines 20–22
+Elastic.TheChart.phase,155,329,F070,650b0294 lines 14–14
+Elastic.TheChart.envelope,158,335,F078,650b0294 lines 21–22
+Elastic.TheChart.strictlyRises,162,345,F071,650b0294 lines 14–14
+Elastic.TheChart.logarithmicBand,165,353,F079,650b0294 lines 25–27
+Elastic.TheChart.smallIndices,170,368,F074,650b0294 lines 20–22
+Elastic.TheChart.outerIndices,174,374,F075,650b0294 lines 20–22
+Elastic.TheChart.switchingIndices,178,386,F076,650b0294 lines 20–22
+Elastic.TheChart.realEquality,181,394,F077,650b0294 lines 20–22
+Elastic.TheChart.stepCrossing,184,424,F080,650b0294 lines 80–84
+Elastic.TheChart.noGridEquality,188,431,F081,650b0294 lines 80–84
+Elastic.TheChart.doubling,191,452,F067,d6f37c2f lines 4–4
+Elastic.SpiralTable.growth,205,471,F088,b0019f07 lines 55–60
+Elastic.SpiralTable.printedPairs,208,489,F084 F085 F086,"b0019f07 lines 18–19, b0019f07 lines 24–25, b0019f07 lines 30–31"
+Elastic.SpiralTable.reportedErrors,215,499,F089,b0019f07 lines 60–60
+Elastic.SpiralTable.rmsOrder,223,507,F090,b0019f07 lines 70–71
+Elastic.SpiralTable.colourRange,228,512,F083,fc4a83da lines 4–4
