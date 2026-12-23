@@ -1,0 +1,38 @@
+{
+  "challenge_module": "MappingsChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Source23.rational_continuity_impossible",
+    "Source23.doubled_step",
+    "Source23.unique_image",
+    "Source23.unique_image_insufficient",
+    "Source23.typed_closure",
+    "Source23.continuity_does_not_supply_preimages",
+    "Source23.typed_associativity_failure",
+    "Source23.real_outputs",
+    "Source23.swap_failure",
+    "Source23.open_operations",
+    "Source23.fundamental",
+    "Source23.derivative_failure",
+    "Source23.superposition_failure",
+    "Source23.derivative_commutation_failure",
+    "Source23.primitive_commutation_failure",
+    "Source23.superposition_nonunique",
+    "Archive.November.coverageStep",
+    "Archive.November.compatibilityStep",
+    "Archive.November.lastCalculation",
+    "Elastic.Source25.sequence_limit",
+    "Elastic.Source25.order_preserved",
+    "Elastic.Source25.shift_allowed",
+    "Elastic.Source25.arithmetic_failure",
+    "Elastic.Source25.derivative_failure",
+    "Elastic.Source25.antiderivative_failure",
+    "Elastic.Source25.ode_alternatives"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

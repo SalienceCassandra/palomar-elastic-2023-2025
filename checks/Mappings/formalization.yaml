@@ -1,0 +1,361 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: Elastic Mathematics / continuity, representation and calculus
+  description: These declarations trace which properties of a real-valued representation follow from
+    continuity, order, surjectivity and compatibility. They also record witnesses against unrestricted
+    transfer of arithmetic and differential operations.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CA
+  msc2020:
+  - 26A15
+sources:
+- title: Elastic Mathematics conversation and manuscript records for Mappings
+  location: Private archive of Cassandra Gustafson, 2023, 2025. See alignment for each record prefix
+    and source line, and declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant
+    drafts, code and retrieved text. Dates of retrieval may differ from composition dates. A message
+    role does not establish authorship of quoted content.
+related_formalizations:
+- id: Elastic-Archive-Lean.zip, private source review, 23 December 2026
+  relationship: builds-on
+  note: The 14 prior Lean modules supplied proof blocks for this development. The submitted Solution
+    preserves their statements and proofs. The current work groups them under audited challenge modules.
+    The declaration map lists original module names and block hashes. The archive review was retrospective.
+    It is separate from the 2023–2025 mathematical sources.
+status:
+  scope: Several records postulate rather than derive continuity. The May 2025 retrieval carries an
+    earlier manuscript date. Sections on prescribed limits, ordering and commutation have their own
+    hypotheses.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Elastic.Source25.sequence_limit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Elastic.Source25.order_preserved
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Elastic.Source25.shift_allowed
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Elastic.Source25.arithmetic_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Elastic.Source25.derivative_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Elastic.Source25.antiderivative_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Elastic.Source25.ode_alternatives
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.rational_continuity_impossible
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.doubled_step
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.unique_image
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.unique_image_insufficient
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.typed_closure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.continuity_does_not_supply_preimages
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.typed_associativity_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.real_outputs
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.swap_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.open_operations
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.fundamental
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.derivative_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.superposition_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.derivative_commutation_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.primitive_commutation_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Source23.superposition_nonunique
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Archive.November.coverageStep
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Archive.November.compatibilityStep
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+  - declaration: Archive.November.lastCalculation
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Mappings/comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions
+      were not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include
+      contributions from the user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical
+      steps into Lean, check proofs and counterexamples, and report mismatches with the historical
+      text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions.
+    OpenAI models supplied substantial mathematical text, statement extraction, Lean translations,
+    proof scripts, explanatory prose and packaging. The project attribution does not imply human authorship
+    of each passage.
+fidelity:
+  divergences: Several records postulate rather than derive continuity. The May 2025 retrieval carries
+    an earlier manuscript date. Sections on prescribed limits, ordering and commutation have their
+    own hypotheses. The mathematical statements originate in model-assisted discussions and document
+    extracts. A challenge states only the particular proposition checked. A counterexample is evidence
+    against the tested implication. Diagnostics and conditional results retain explicit premises.
+    No claim of originality or general validity of the full manuscripts is made.
+review:
+  status: unchecked
+  notes: No independent human peer review or Palomar editorial decision is asserted. The original
+    source-to-Lean interpretation requires reader judgment.
+alignment:
+  statements:
+  - source: Original record and line references 2e29b26b:103; 6f8efd60:103; afb711e6:103. See MappingsChallenge.lean
+      line 50.
+    lean: Elastic.Source25.sequence_limit
+    module: Solution
+    status: proved
+    note: Every increasing bijection of the real line is an order isomorphism and hence continuous.
+      This proves the displayed sequence claim whenever the input sequence converges. The line breaks
+      are those of the archived text extraction.
+  - source: Original record and line references 2e29b26b:121; 6f8efd60:121; afb711e6:121. See MappingsChallenge.lean
+      line 56.
+    lean: Elastic.Source25.order_preserved
+    module: Solution
+    status: proved
+    note: The order comparisons between two real arguments and between their EN images coincide. This
+      does not assert that a strict inequality between two sequences stays strict at their limits.
+  - source: Original record and line references 2e29b26b, section 1. Auxiliary result for a check
+      of those excerpts. See MappingsChallenge.lean line 61.
+    lean: Elastic.Source25.shift_allowed
+    module: Solution
+    status: proved
+    note: Translation by one satisfies the stated axioms.
+  - source: Original record and line references 2e29b26b:73; 2e29b26b:78; 2e29b26b:80; 6f8efd60:73;
+      6f8efd60:78; 6f8efd60:80; afb711e6:73; afb711e6:78; afb711e6:80. See MappingsChallenge.lean
+      line 65.
+    lean: Elastic.Source25.arithmetic_failure
+    module: Solution
+    status: proved
+    note: With EN(x) = x + 1, at (1,1) the left side is 2 and the right side 1. The stated restriction
+      also permits y = −1, where EN(y) vanishes. The line breaks are those of the archived text extraction.
+  - source: Original record and line references 2e29b26b:173; 6f8efd60:173; afb711e6:173. See MappingsChallenge.lean
+      line 74.
+    lean: Elastic.Source25.derivative_failure
+    module: Solution
+    status: proved
+    note: Take f identically zero and EN(x) = x + 1. The derivative of the composition is zero, whereas
+      EN of the derivative is one. Both derivatives exist everywhere. The line breaks are those of
+      the archived text extraction.
+  - source: Original record and line references 2e29b26b:175; 6f8efd60:175; afb711e6:175. See MappingsChallenge.lean
+      line 81.
+    lean: Elastic.Source25.antiderivative_failure
+    module: Solution
+    status: proved
+    note: Zero is an antiderivative of zero. The admissible translation sends both to one, but the
+      derivative of one is zero. Even a change of integration constant cannot change that derivative.
+      The line breaks are those of the archived text extraction.
+  - source: Original record and line references f21dc0b0:51. See MappingsChallenge.lean line 88.
+    lean: Elastic.Source25.ode_alternatives
+    module: Solution
+    status: proved
+    note: The two alternatives are inequivalent under the three EN axioms. The zero trajectory and
+      zero forcing satisfy the first formulation with EN(x) = x + 1 and fail the second.
+  - source: Original record and line references 544b6685:47. See MappingsChallenge.lean line 100.
+    lean: Source23.rational_continuity_impossible
+    module: Solution
+    status: proved
+    note: In the ordinary real topology the continuity set of a real function is a countable intersection
+      of open sets. If it contains every rational it is dense and must contain an irrational by the
+      Baire theorem. Lean rules out the proposed pattern.
+  - source: Original record and line references a17d6c35:14. See MappingsChallenge.lean line 105.
+    lean: Source23.doubled_step
+    module: Solution
+    status: proved
+    note: The branch formulas have exactly the same limits. Multiplication by two and its inverse
+      preserve the punctured neighborhood at zero. This works for every function without assuming
+      either limit exists.
+  - source: Original record and line references 11efd086:10. See MappingsChallenge.lean line 111.
+    lean: Source23.unique_image
+    module: Solution
+    status: proved
+    note: The printed unique-output condition follows for every function merely by evaluating it at
+      the input.
+  - source: Original record and line references 11efd086:10. See MappingsChallenge.lean line 115.
+    lean: Source23.unique_image_insufficient
+    module: Solution
+    status: proved
+    note: The constant zero map has a unique output for each real input and fails injectivity. The
+      unique-output criterion by itself cannot establish the heading.
+  - source: Original record and line references 0f5ae09c:42. See MappingsChallenge.lean line 120.
+    lean: Source23.typed_closure
+    module: Solution
+    status: proved
+    note: The postulate already gives a map from two elements of the elastic type back to that type.
+      Closure therefore follows from the declared codomain.
+  - source: Original record and line references 0f5ae09c:51. See MappingsChallenge.lean line 125.
+    lean: Source23.continuity_does_not_supply_preimages
+    module: Solution
+    status: proved
+    note: The proof takes preimages of all elastic values. A continuous constant map into the reals
+      has no preimage of one. The preceding function type and continuity axiom therefore do not justify
+      this step.
+  - source: Original record and line references 0f5ae09c:57. See MappingsChallenge.lean line 130.
+    lean: Source23.typed_associativity_failure
+    module: Solution
+    status: proved
+    note: The identity map on the reals is continuous and onto. The operation x+y+xy(x+y) is a closed,
+      commutative operation with zero identity. Grouping 1,1,2 gives 54 or 100. This tests the explicit
+      postulates. The phrase about analogy with addition names no additional laws.
+  - source: Original record and line references 9fd823c8:11; 9fd823c8:17. See MappingsChallenge.lean
+      line 137.
+    lean: Source23.real_outputs
+    module: Solution
+    status: proved
+    note: A total real-valued function supplies EN(x) for each input.
+  - source: Original record and line references aff38d83:11; aff38d83:17; f4c89e4a:19; f4c89e4a:33.
+      See MappingsChallenge.lean line 142.
+    lean: Source23.swap_failure
+    module: Solution
+    status: proved
+    note: The bijection that interchanges 0 and 1 and fixes every other real reverses this pair. Injectivity
+      gives distinct images, with no sign for their difference.
+  - source: Original record and line references e86cd2ee:29; e86cd2ee:35; e86cd2ee:43. See MappingsChallenge.lean
+      line 147.
+    lean: Source23.open_operations
+    module: Solution
+    status: proved
+    note: The topology axioms listed in 9fd823c8 give this operation for every topology. The separate
+      expression U ± δ does not by itself define a topology.
+  - source: Original record and line references b56f47e8:52. See MappingsChallenge.lean line 153.
+    lean: Source23.fundamental
+    module: Solution
+    status: proved
+    note: For any particular real-valued function meeting the stated continuity and antiderivative
+      assumptions, the integral equals the endpoint difference. No set-valued derivative is introduced.
+  - source: Original record and line references b56f47e8:26. See MappingsChallenge.lean line 159.
+    lean: Source23.derivative_failure
+    module: Solution
+    status: proved
+    note: The definition allows a real function plus a fixed unit shift. Shifting the map that interchanges
+      zero and one preserves its discontinuity. There is no derivative everywhere.
+  - source: Original record and line references 954cf0ba:38. See MappingsChallenge.lean line 164.
+    lean: Source23.superposition_failure
+    module: Solution
+    status: proved
+    note: Take the displayed residual tolerance as one for the linear operator y′. Each copy of y(x)=x
+      has residual one everywhere. Their sum has residual two at zero, outside the allowed band.
+  - source: Original record and line references 8231675d:29; 919b2c47:17. See MappingsChallenge.lean
+      line 170.
+    lean: Source23.derivative_commutation_failure
+    module: Solution
+    status: proved
+    note: For f(t)=t and EN(t)=t+1, both smooth, the left derivative is one and the transformed derivative
+      is two. This refutes the displayed equation with ordinary differentiation.
+  - source: Original record and line references 8231675d:36. See MappingsChallenge.lean line 176.
+    lean: Source23.primitive_commutation_failure
+    module: Solution
+    status: proved
+    note: For the constant integrand one take F(x)=x. The derivative of EN(F(x)) is one, whereas EN(1)=2.
+      No additive integration constant changes that derivative.
+  - source: Original record and line references 954cf0ba:52. See MappingsChallenge.lean line 182.
+    lean: Source23.superposition_nonunique
+    module: Solution
+    status: proved
+    note: The functions zero and x share the initial value zero. Their derivatives are zero and one,
+      both in the same unit residual band.
+  - source: Original record and line references 0f5ae09c:51; 1951d867:43. See MappingsChallenge.lean
+      line 192.
+    lean: Archive.November.coverageStep
+    module: Solution
+    status: proved
+    note: The stated map and continuity alone do not give surjectivity. With E = ℝ the continuous
+      constant-zero map misses 1. Defining E to be the image would change the premise.
+  - source: Original record and line references 0f5ae09c:73; 1951d867:65. See MappingsChallenge.lean
+      line 198.
+    lean: Archive.November.compatibilityStep
+    module: Solution
+    status: proved
+    note: The equality requires EN(x)⊕EN(y)=EN(x⊕′y). This compatibility is used before it is established.
+      With EN the identity, + on the reals and subtraction on the output, the equality fails. This
+      diagnostic tests the missing step only.
+  - source: Original record and line references 0f5ae09c:73; 1951d867:63. See MappingsChallenge.lean
+      line 206.
+    lean: Archive.November.lastCalculation
+    module: Solution
+    status: proved
+    note: The calculation is valid conditional on having representatives, the compatibility equality
+      and an associative real operation. These requirements are explicit in Lean. The original proof
+      still has a gap.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.
