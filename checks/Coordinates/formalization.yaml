@@ -1,0 +1,248 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: Elastic Mathematics / digit indices and coordinate formulas
+  description: This group checks finite positions, scaling, arithmetic on digit samples, a rotation,
+    and discrete counts in archived examples. It separates measured outputs from exact consequences
+    of specified index and coordinate rules.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.GM
+  msc2020:
+  - 00A05
+sources:
+- title: Elastic Mathematics conversation and manuscript records for Coordinates
+  location: Private archive of Cassandra Gustafson, 2025. See alignment for each record prefix and
+    source line, and declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant
+    drafts, code and retrieved text. Dates of retrieval may differ from composition dates. A message
+    role does not establish authorship of quoted content.
+related_formalizations:
+- id: Elastic-Archive-Lean.zip, private source review, 23 December 2026
+  relationship: builds-on
+  note: The 14 prior Lean modules supplied proof blocks for this development. The submitted Solution
+    preserves their statements and proofs. The current work groups them under audited challenge modules.
+    The declaration map lists original module names and block hashes. The archive review was retrospective.
+    It is separate from the 2023–2025 mathematical sources.
+status:
+  scope: The statements apply only to the specified arrays, constants, integer indices and exact real
+    formulas. They do not assert statistical independence, infer a hidden sequence or predict unseen
+    digits.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Elastic.Source25.oct6_first_range
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.oct6_second_range
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.centered_digits
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.range_counts
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.alpha_channel
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.frame_schedule
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.matrix_claim_fails
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.printed_time_order
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.sample_count
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.fibonacci_last_digit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.compass_step
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.turning_step
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.rotation_step
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.subscript_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.highlight_indices
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.shell_size
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+  - declaration: Elastic.Source25.digit_scale
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Coordinates/comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions
+      were not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include
+      contributions from the user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical
+      steps into Lean, check proofs and counterexamples, and report mismatches with the historical
+      text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions.
+    OpenAI models supplied substantial mathematical text, statement extraction, Lean translations,
+    proof scripts, explanatory prose and packaging. The project attribution does not imply human authorship
+    of each passage.
+fidelity:
+  divergences: The statements apply only to the specified arrays, constants, integer indices and exact
+    real formulas. They do not assert statistical independence, infer a hidden sequence or predict
+    unseen digits. The mathematical statements originate in model-assisted discussions and document
+    extracts. A challenge states only the particular proposition checked. A counterexample is evidence
+    against the tested implication. Diagnostics and conditional results retain explicit premises.
+    No claim of originality or general validity of the full manuscripts is made.
+review:
+  status: unchecked
+  notes: No independent human peer review or Palomar editorial decision is asserted. The original
+    source-to-Lean interpretation requires reader judgment.
+alignment:
+  statements:
+  - source: Original record and line references 29417e2e:10. See CoordinatesChallenge.lean line 75.
+    lean: Elastic.Source25.oct6_first_range
+    module: Solution
+    status: proved
+    note: The exact exclusive stop determines which multiples of three are selected. The two versions
+      use different endpoints.
+  - source: Original record and line references 8e30b111:11. See CoordinatesChallenge.lean line 80.
+    lean: Elastic.Source25.oct6_second_range
+    module: Solution
+    status: proved
+    note: The exact exclusive stop determines which multiples of three are selected. The two versions
+      use different endpoints.
+  - source: Original record and line references ba639b32:4. See CoordinatesChallenge.lean line 85.
+    lean: Elastic.Source25.centered_digits
+    module: Solution
+    status: proved
+    note: Both coordinate rules send digits to intervals centered at zero. The result concerns the
+      allowed ranges, not the sample mean.
+  - source: Original record and line references 29417e2e:6. See CoordinatesChallenge.lean line 91.
+    lean: Elastic.Source25.range_counts
+    module: Solution
+    status: proved
+    note: The decimal precision includes the leading integer digit. A replay with mpmath 1.3.0 yielded
+      9,999 fractional characters and 3,332 selected triples. Lean checks the counts conditional on
+      string lengths.
+  - source: Original record and line references aad4cc9e:27. See CoordinatesChallenge.lean line 97.
+    lean: Elastic.Source25.alpha_channel
+    module: Solution
+    status: proved
+    note: With the recorded depth range from zero to two the specified alpha value equals normalized
+      sample position. This is a property of the input colors.
+  - source: Original record and line references 5c2be70f:56. See CoordinatesChallenge.lean line 102.
+    lean: Elastic.Source25.frame_schedule
+    module: Solution
+    status: proved
+    note: The same data series returns every fifth frame with the azimuth advanced by twenty degrees.
+  - source: Original record and line references a0e7d11a:10. See CoordinatesChallenge.lean line 107.
+    lean: Elastic.Source25.matrix_claim_fails
+    module: Solution
+    status: proved
+    note: The displayed formulas give 2 × 512 × 102 versus 512². Their ratio exceeds one fifth, contradicting
+      the claimed 80 percent reduction.
+  - source: Original record and line references a0e7d11a:10. See CoordinatesChallenge.lean line 113.
+    lean: Elastic.Source25.printed_time_order
+    module: Solution
+    status: proved
+    note: The printed second time exceeds the first. Lean checks the comparison in hundredths of a
+      millisecond. It does not certify the timings.
+  - source: Original record and line references 69f165ab:170. See CoordinatesChallenge.lean line 117.
+    lean: Elastic.Source25.sample_count
+    module: Solution
+    status: proved
+    note: The half-open integer range contains 590 inputs.
+  - source: Original record and line references 2fc451de:21. See CoordinatesChallenge.lean line 121.
+    lean: Elastic.Source25.fibonacci_last_digit
+    module: Solution
+    status: proved
+    note: The recurrence modulo ten repeats its initial pair at step 60. Induction gives the terminal-digit
+      equality for all indices.
+  - source: Original record and line references a06bee8c:1. See CoordinatesChallenge.lean line 126.
+    lean: Elastic.Source25.compass_step
+    module: Solution
+    status: proved
+    note: The squared cosine and sine components sum to one for every digit.
+  - source: Original record and line references 5d461154:20. See CoordinatesChallenge.lean line 132.
+    lean: Elastic.Source25.turning_step
+    module: Solution
+    status: proved
+    note: Each cumulative heading gives a unit increment. This retains the addition to the previous
+      angle.
+  - source: Original record and line references f1e80ae7:16. See CoordinatesChallenge.lean line 138.
+    lean: Elastic.Source25.rotation_step
+    module: Solution
+    status: proved
+    note: The recorded rotation matrix preserves the squared length of the input direction in exact
+      arithmetic.
+  - source: Original record and line references 89dd6bea:14; 98ea689e:9; eae745f6:15; fdc3e149:13.
+      See CoordinatesChallenge.lean line 144.
+    lean: Elastic.Source25.subscript_failure
+    module: Solution
+    status: proved
+    note: The array begins at the first fractional digit. Zero-based index 3 points to the fourth
+      digit, although 3 is prime and 4 is composite. This contradicts a one-based prime-position interpretation.
+  - source: Original record and line references ec3c96ad:2. See CoordinatesChallenge.lean line 149.
+    lean: Elastic.Source25.highlight_indices
+    module: Solution
+    status: proved
+    note: With the leading 3 retained, fractional digit 762 has array index 762. The highlighted block
+      ends at 766. Lean checks the index mismatch. A separate mpmath 1.3.0 replay gives 499999 at
+      the marked indices and 999999 one place later.
+  - source: Original record and line references ed64247a:26. See CoordinatesChallenge.lean line 154.
+    lean: Elastic.Source25.shell_size
+    module: Solution
+    status: proved
+    note: Ten thousand samples split into 100 blocks of 100 with zero remainder.
+  - source: Original record and line references 7610004f:20. See CoordinatesChallenge.lean line 158.
+    lean: Elastic.Source25.digit_scale
+    module: Solution
+    status: proved
+    note: The two extreme digits are mapped to zero and one before palette application.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.

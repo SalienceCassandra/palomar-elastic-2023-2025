@@ -1,0 +1,29 @@
+{
+  "challenge_module": "CoordinatesChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Elastic.Source25.oct6_first_range",
+    "Elastic.Source25.oct6_second_range",
+    "Elastic.Source25.centered_digits",
+    "Elastic.Source25.range_counts",
+    "Elastic.Source25.alpha_channel",
+    "Elastic.Source25.frame_schedule",
+    "Elastic.Source25.matrix_claim_fails",
+    "Elastic.Source25.printed_time_order",
+    "Elastic.Source25.sample_count",
+    "Elastic.Source25.fibonacci_last_digit",
+    "Elastic.Source25.compass_step",
+    "Elastic.Source25.turning_step",
+    "Elastic.Source25.rotation_step",
+    "Elastic.Source25.subscript_failure",
+    "Elastic.Source25.highlight_indices",
+    "Elastic.Source25.shell_size",
+    "Elastic.Source25.digit_scale"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
