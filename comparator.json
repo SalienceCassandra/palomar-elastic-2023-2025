@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Archive.Pair.addition_commutes",
+    "Archive.Pair.multiplication_commutes",
+    "Archive.Pair.addition_domain",
+    "Archive.Pair.addition_not_closed",
+    "Archive.Pair.multiplication_closed",
+    "Archive.Pair.addition_associativity_refuted",
+    "Archive.Pair.multiplication_associativity_refuted",
+    "Archive.Pair.both_groupings",
+    "Source23.early_rules",
+    "Source23.paired_is_not_closed",
+    "Elastic.RealRanges.real_interval_ranges",
+    "Elastic.RealRanges.real_interval_laws",
+    "Elastic.RealRanges.probability_product",
+    "Archive.ODE.solution_iff",
+    "Archive.ODE.endpoint_bounds",
+    "Archive.ODE.attainable_iff"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

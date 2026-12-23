@@ -1,0 +1,275 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: 'Elastic Mathematics: arithmetic of pairs, interval ranges and attainable values'
+  description: Three arithmetic rules from October 2023 are examined separately. The real pair operations
+    fail associativity on legal inputs. Multiplying matching endpoints can reverse order for negative
+    intervals. Four-corner multiplication gives the exact attainable interval, commutes and associates.
+    A related theorem identifies all attainable values at fixed time for a scalar differential equation
+    with a common initial value and a constant coefficient chosen from a closed interval.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CA
+  - math.NA
+  msc2020:
+  - 65G40
+  - 34A30
+sources:
+- title: Elastic Numbers as real pairs
+  type: other
+  location: 5 October 2023, private Elastic Mathematics conversation, assistant message 366377fb,
+    lines 4–29
+  relationship: adapts
+  note: The record asks for tests of commutativity and associativity. Counterexamples and domain calculations
+    are new checks on its formulas. The source title is descriptive. The historical drafts were model-assisted
+    and directed by Cassandra Gustafson.
+- title: Interval sum, numerical e-AND and a scalar differential equation
+  type: other
+  location: 5 October 2023, private Elastic Mathematics conversation, assistant message 08fc5691,
+    lines 8–35
+  relationship: adapts
+  note: The numerical product is distinguished from an event intersection. The differential equation
+    is interpreted using one constant choice from the interval and a common initial value. The source
+    title is descriptive. The historical drafts were model-assisted and directed by Cassandra Gustafson.
+- title: Multiplication at matching endpoints
+  type: other
+  location: 6 October 2023, private Elastic Mathematics conversation, assistant message 95a8ddd6,
+    lines 28–45
+  relationship: adapts
+  note: This earlier formula multiplies the first components and the second components separately.
+    Its failure of endpoint order for signed inputs is tested on its own terms. The source title is
+    descriptive. The historical drafts were model-assisted and directed by Cassandra Gustafson.
+- title: Four-corner interval multiplication
+  type: other
+  location: 6 October 2023, private Elastic Mathematics conversation, assistant message 167af624,
+    lines 8–52
+  relationship: adapts
+  note: The full attainable product range and its associative law are proved for ordered real intervals.
+    The source title is descriptive. The historical drafts were model-assisted and directed by Cassandra
+    Gustafson.
+- title: Introduction to Interval Analysis
+  authors:
+  - Ramon E. Moore
+  - R. Baker Kearfott
+  - Michael J. Cloud
+  id: https://doi.org/10.1137/1.9780898717716
+  type: book
+  location: SIAM, 2009, chapters 2 and 4, especially section 4.1
+  relationship: background
+  note: The range interpretation of interval arithmetic and the laws of the interval operations are
+    classical. This book gives mathematical context and is not the historical source of the archived
+    wording.
+related_formalizations:
+- id: Elastic-Archive-Lean.zip, private source review, 23 December 2026
+  relationship: builds-on
+  note: The 14 prior Lean modules supplied proof blocks for this development. The submitted Solution
+    preserves their statements and proofs. The current work groups them under audited challenge modules.
+    The declaration map lists original module names and block hashes. The archive review was retrospective.
+    It is separate from the 2023–2025 mathematical sources.
+status:
+  scope: The pair results use the printed reading after each operation. All interval statements requiring
+    order have explicit hypotheses. The scalar ODE fixes one real coefficient per trajectory. No theorem
+    about arbitrary variable coefficients, statistical independence or machine rounding is claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Archive.Pair.addition_commutes
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.multiplication_commutes
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.addition_domain
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.addition_not_closed
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.multiplication_closed
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.addition_associativity_refuted
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.multiplication_associativity_refuted
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.Pair.both_groupings
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.early_rules
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Source23.paired_is_not_closed
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.RealRanges.real_interval_ranges
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.RealRanges.real_interval_laws
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Elastic.RealRanges.probability_product
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ODE.solution_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ODE.endpoint_bounds
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+  - declaration: Archive.ODE.attainable_iff
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions
+      were not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include
+      contributions from the user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical
+      steps into Lean, check proofs and counterexamples, and report mismatches with the historical
+      text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions.
+    OpenAI models supplied substantial mathematical text, statement extraction, Lean translations,
+    proof scripts, explanatory prose and packaging. The project attribution does not imply human authorship
+    of each passage.
+fidelity:
+  divergences: The pair results use the printed reading after each operation. All interval statements
+    requiring order have explicit hypotheses. The scalar ODE fixes one real coefficient per trajectory.
+    No theorem about arbitrary variable coefficients, statistical independence or machine rounding
+    is claimed. The mathematical statements originate in model-assisted discussions and document extracts.
+    A challenge states only the particular proposition checked. A counterexample is evidence against
+    the tested implication. Diagnostics and conditional results retain explicit premises. No claim
+    of originality or general validity of the full manuscripts is made.
+review:
+  status: unchecked
+  notes: No independent human peer review or Palomar editorial decision is asserted. The original
+    source-to-Lean interpretation requires reader judgment.
+alignment:
+  statements:
+  - source: Original record and line references 366377fb:20. See Challenge.lean line 59.
+    lean: Archive.Pair.addition_commutes
+    module: Solution
+    status: proved
+    note: The proposed pair sum commutes as an equality of ordered pairs.
+  - source: Original record and line references 366377fb:22. See Challenge.lean line 63.
+    lean: Archive.Pair.multiplication_commutes
+    module: Solution
+    status: proved
+    note: The proposed pair product commutes as an equality of ordered pairs.
+  - source: Original record and line references 366377fb:9. See Challenge.lean line 68.
+    lean: Archive.Pair.addition_domain
+    module: Solution
+    status: proved
+    note: Among legal operands the sum is legal exactly when the two elasticities sum to at most one.
+  - source: Original record and line references 366377fb:9. See Challenge.lean line 73.
+    lean: Archive.Pair.addition_not_closed
+    module: Solution
+    status: proved
+    note: Addition fails closure on the specified domain. Two elasticities equal to one suffice.
+  - source: Original record and line references 366377fb:13. See Challenge.lean line 77.
+    lean: Archive.Pair.multiplication_closed
+    module: Solution
+    status: proved
+    note: A product of legal inputs remains legal.
+  - source: Original record and line references 366377fb:28. See Challenge.lean line 82.
+    lean: Archive.Pair.addition_associativity_refuted
+    module: Solution
+    status: proved
+    note: Regrouping can change the sum even when both groupings are legal throughout.
+  - source: Original record and line references 366377fb:28. See Challenge.lean line 86.
+    lean: Archive.Pair.multiplication_associativity_refuted
+    module: Solution
+    status: proved
+    note: Regrouping can change the product even when both groupings are legal throughout.
+  - source: Original record and line references 366377fb:8. See Challenge.lean line 90.
+    lean: Archive.Pair.both_groupings
+    module: Solution
+    status: proved
+    note: One triple gives four exact outcomes witnessing the failures of the two laws.
+  - source: Original record and line references 95a8ddd6:40; 95a8ddd6:42. See Challenge.lean line
+      113.
+    lean: Source23.early_rules
+    module: Solution
+    status: proved
+    note: Without imposing an interval interpretation, coordinatewise addition commutes and associates,
+      and matching-endpoint multiplication distributes over it.
+  - source: Original record and line references 95a8ddd6:28. See Challenge.lean line 119.
+    lean: Source23.paired_is_not_closed
+    module: Solution
+    status: proved
+    note: Two ordered intervals can have a reversed pair of matching endpoint products.
+  - source: Original record and line references 08fc5691:14; 167af624:14; 167af624:15; 2d250fe8:41;
+      68758538:23; 6b20a243:11; 89eafcac:17; 89eafcac:21; b410a72c:8; b410a72c:9; f6bbbcaf:11. See
+      Challenge.lean line 137.
+    lean: Elastic.RealRanges.real_interval_ranges
+    module: Solution
+    status: proved
+    note: With ordered inputs the sum and four-corner product remain ordered. Both intervals coincide
+      with their full sets of attained values.
+  - source: Original record and line references 167af624:24; 167af624:25; 167af624:43; 167af624:44;
+      2d250fe8:42. See Challenge.lean line 146.
+    lean: Elastic.RealRanges.real_interval_laws
+    module: Solution
+    status: proved
+    note: Sum and four-corner product commute and associate on ordered closed real intervals.
+  - source: Original record and line references 08fc5691:27. See Challenge.lean line 155.
+    lean: Elastic.RealRanges.probability_product
+    module: Solution
+    status: proved
+    note: For intervals in the unit interval the matching endpoints give the exact numerical product
+      range. No probability model is assumed.
+  - source: Original record and line references 08fc5691:32. See Challenge.lean line 170.
+    lean: Archive.ODE.solution_iff
+    module: Solution
+    status: proved
+    note: The unique real solution of the scalar constant-coefficient equation with a fixed initial
+      value is the corresponding exponential trajectory.
+  - source: Original record and line references 08fc5691:35. See Challenge.lean line 177.
+    lean: Archive.ODE.endpoint_bounds
+    module: Solution
+    status: proved
+    note: The two extremal coefficients bound each trajectory at every time, with explicit minimum
+      and maximum to account for signs.
+  - source: Original record and line references 08fc5691:35. See Challenge.lean line 185.
+    lean: Archive.ODE.attainable_iff
+    module: Solution
+    status: proved
+    note: A real value is attained at the specified time by a constant coefficient in the interval
+      exactly when it lies between the two endpoint solutions.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.
