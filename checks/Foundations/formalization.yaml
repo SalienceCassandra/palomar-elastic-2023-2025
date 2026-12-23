@@ -1,0 +1,431 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: Elastic Mathematics / sets, intervals and algebraic structure
+  description: This collection checks proposed elementary structures, their domain restrictions, and
+    explicit failures of structural claims in 2023 records. It includes statements about finite sets,
+    ordered endpoints, discrete examples, optimization and closure.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.GM
+  msc2020:
+  - 00A05
+sources:
+- title: Elastic Mathematics conversation and manuscript records for Foundations
+  location: Private archive of Cassandra Gustafson, 2023. See alignment for each record prefix and
+    source line, and declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant
+    drafts, code and retrieved text. Dates of retrieval may differ from composition dates. A message
+    role does not establish authorship of quoted content.
+related_formalizations:
+- id: Elastic-Archive-Lean.zip, private source review, 23 December 2026
+  relationship: builds-on
+  note: The 14 prior Lean modules supplied proof blocks for this development. The submitted Solution
+    preserves their statements and proofs. The current work groups them under audited challenge modules.
+    The declaration map lists original module names and block hashes. The archive review was retrospective.
+    It is separate from the 2023–2025 mathematical sources.
+status:
+  scope: Each result uses its displayed operations and domains. Several checks establish a finite
+    witness or a single algebraic implication. No uniform formalization of all proposed elastic structures
+    is assumed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Source23.threshold_one
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.center_band
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.union_expands
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.factorization_counterexample
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.binomial_discrepancy
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.edgeless_graph
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.conflicting_membership
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.irrational_translation
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.early_example
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.ordinary_power_sets
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.singleton
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.midpoint
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.difference
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.overlap
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.exponential
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.interval_identities
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.no_additive_inverse
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.no_multiplicative_inverse
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.sum_bound
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.signed_bound_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.probability
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.set_example
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.elastic_and
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.parity_does_not_determine_thirteen
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.group_claim
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.rational_distance
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.disjoint_probability_ranges
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.invalid_probability_band
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.lp_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.minimax_direction_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.pure_nash_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.scalar_closure_failure
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.elastic_lines
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+  - declaration: Source23.triangle_area_bounds
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Foundations/comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions
+      were not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include
+      contributions from the user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical
+      steps into Lean, check proofs and counterexamples, and report mismatches with the historical
+      text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions.
+    OpenAI models supplied substantial mathematical text, statement extraction, Lean translations,
+    proof scripts, explanatory prose and packaging. The project attribution does not imply human authorship
+    of each passage.
+fidelity:
+  divergences: Each result uses its displayed operations and domains. Several checks establish a finite
+    witness or a single algebraic implication. No uniform formalization of all proposed elastic structures
+    is assumed. The mathematical statements originate in model-assisted discussions and document extracts.
+    A challenge states only the particular proposition checked. A counterexample is evidence against
+    the tested implication. Diagnostics and conditional results retain explicit premises. No claim
+    of originality or general validity of the full manuscripts is made.
+review:
+  status: unchecked
+  notes: No independent human peer review or Palomar editorial decision is asserted. The original
+    source-to-Lean interpretation requires reader judgment.
+alignment:
+  statements:
+  - source: Original record and line references a17d6c35:41. See FoundationsChallenge.lean line 47.
+    lean: Source23.threshold_one
+    module: Solution
+    status: proved
+    note: The text requires the remainder to be strictly below the threshold. The remainder is one
+      and the given threshold is one. Strict comparison fails.
+  - source: Original record and line references 76580362:38. See FoundationsChallenge.lean line 51.
+    lean: Source23.center_band
+    module: Solution
+    status: proved
+    note: For a real eigenvalue the displayed containment is equivalent to a nonnegative radius. The
+      same symbol occurs on both sides. This is not an estimate of the movement under matrix perturbation.
+  - source: Original record and line references 1adeca6c:26; 9110a39e:34. See FoundationsChallenge.lean
+      line 55.
+    lean: Source23.union_expands
+    module: Solution
+    status: proved
+    note: Union with a new family always retains every member of the input. Thus the proposed formula
+      permits enlargement or equality and cannot express removal.
+  - source: Original record and line references 65b10988:22. See FoundationsChallenge.lean line 59.
+    lean: Source23.factorization_counterexample
+    module: Solution
+    status: proved
+    note: The preceding polynomial permits a leading coefficient other than one. For the real polynomial
+      2x, evaluation at zero forces the single root parameter to be zero. At one the proposed product
+      then equals one instead of two.
+  - source: Original record and line references fb14839e:44. See FoundationsChallenge.lean line 64.
+    lean: Source23.binomial_discrepancy
+    module: Solution
+    status: proved
+    note: For the printed ordinary powers and real coefficients the discrepancy is exactly zero for
+      every natural exponent. The display supplies no altered multiplication procedure.
+  - source: Original record and line references c34485ba:34. See FoundationsChallenge.lean line 69.
+    lean: Source23.edgeless_graph
+    module: Solution
+    status: proved
+    note: The printed description requires a clique in the graph itself. For every proposed vertex
+      count the empty edge relation is symmetric and has no loops, and no two vertices form a clique.
+      Taking c=2 suffices.
+  - source: Original record and line references ea19bcac:33. See FoundationsChallenge.lean line 76.
+    lean: Source23.conflicting_membership
+    module: Solution
+    status: proved
+    note: The rational number zero and the integer zero are the same real. The two universal membership
+      rules require both inclusion and exclusion. This tests the simultaneous implications without
+      giving either precedence.
+  - source: Original record and line references ea19bcac:10. See FoundationsChallenge.lean line 81.
+    lean: Source23.irrational_translation
+    module: Solution
+    status: proved
+    note: For ordinary planar coordinates, translate the unit right triangle to A=(√2,√2). Both coordinates
+      of A are irrational and the squared distances are 1, 1 and 2. No alternative distance rule is
+      stated here.
+  - source: Original record and line references 95a8ddd6:45. See FoundationsChallenge.lean line 89.
+    lean: Source23.early_example
+    module: Solution
+    status: proved
+    note: With [2,3] and [1,2], the printed sum is [3,5] and the two-corner product is [2,6].
+  - source: Original record and line references 2d250fe8:6. See FoundationsChallenge.lean line 93.
+    lean: Source23.ordinary_power_sets
+    module: Solution
+    status: proved
+    note: For every finite ground set, each member has two membership choices. Lean checks the finite
+      cardinal formula. Infinite cardinal arithmetic is outside this statement.
+  - source: Original record and line references 6b20a243:6; 89eafcac:10; f6bbbcaf:6. See FoundationsChallenge.lean
+      line 98.
+    lean: Source23.singleton
+    module: Solution
+    status: proved
+    note: A real r has the singleton interval [r,r]. This supplies the real-number part of the proposed
+      existence axiom.
+  - source: Original record and line references 89eafcac:37. See FoundationsChallenge.lean line 102.
+    lean: Source23.midpoint
+    module: Solution
+    status: proved
+    note: The midpoint lies in the interval and is equally distant from its endpoints. The archive
+      supplies no sampling distribution for an expectation.
+  - source: Original record and line references 68758538:22. See FoundationsChallenge.lean line 107.
+    lean: Source23.difference
+    module: Solution
+    status: proved
+    note: Subtracting the highest second value gives the least difference and subtracting the lowest
+      gives the greatest. Lean constructs inputs for every intermediate real value.
+  - source: Original record and line references b18f33b0:10. See FoundationsChallenge.lean line 112.
+    lean: Source23.overlap
+    module: Solution
+    status: proved
+    note: The overlap has lower endpoint max of the lowers and upper endpoint min of the uppers. It
+      is empty exactly when one input ends strictly before the other starts.
+  - source: Original record and line references f608fffb:9. See FoundationsChallenge.lean line 118.
+    lean: Source23.exponential
+    module: Solution
+    status: proved
+    note: The ordinary exponential is continuous and increasing. Its image of [a,b] is exactly [exp(a),exp(b)].
+  - source: Original record and line references 6b20a243:13; f6bbbcaf:13. See FoundationsChallenge.lean
+      line 123.
+    lean: Source23.interval_identities
+    module: Solution
+    status: proved
+    note: The two specified arithmetic operations have [0,0] and [1,1] as identities. Right identities
+      are checked here and commutativity supplies the left identities.
+  - source: Original record and line references 6b20a243:14; f6bbbcaf:14. See FoundationsChallenge.lean
+      line 130.
+    lean: Source23.no_additive_inverse
+    module: Solution
+    status: proved
+    note: The interval [0,1] would need a summand [0,−1] to give [0,0]. Its endpoints would be reversed.
+  - source: Original record and line references 6b20a243:14; f6bbbcaf:14. See FoundationsChallenge.lean
+      line 135.
+    lean: Source23.no_multiplicative_inverse
+    module: Solution
+    status: proved
+    note: For [1,2] to multiply to [1,1], even the two products of its endpoints with the other lower
+      endpoint would both need to equal one. This is impossible.
+  - source: Original record and line references 693645a3:29; ebf95631:17. See FoundationsChallenge.lean
+      line 142.
+    lean: Source23.sum_bound
+    module: Solution
+    status: proved
+    note: The two lower bounds add and so do the two upper bounds. The sum of the positive radii is
+      positive.
+  - source: Original record and line references 693645a3:47; ebf95631:24. See FoundationsChallenge.lean
+      line 148.
+    lean: Source23.signed_bound_failure
+    module: Solution
+    status: proved
+    note: The proof gives cδ as a new positive bound for arbitrary real c. At c=−1 and δ=1 this becomes
+      −1 and reverses the bounds. This failure concerns the proposed radius.
+  - source: Original record and line references 4bd9060f:24. See FoundationsChallenge.lean line 154.
+    lean: Source23.probability
+    module: Solution
+    status: proved
+    note: The proof explicitly uses p₁+p₂≤1. Subtracting two nonnegative radii preserves that bound.
+      No probability model is inferred beyond the stated inequality.
+  - source: Original record and line references 2eb50f98:14; 2eb50f98:20. See FoundationsChallenge.lean
+      line 159.
+    lean: Source23.set_example
+    module: Solution
+    status: proved
+    note: The set {5,15} has two distinct members. The interaction condition never fires.
+  - source: Original record and line references 2eb50f98:27. See FoundationsChallenge.lean line 165.
+    lean: Source23.elastic_and
+    module: Solution
+    status: proved
+    note: When both propositions are true the disjunction and conjunction agree. The other three Boolean
+      cases keep the original conjunction.
+  - source: Original record and line references 2eb50f98:54. See FoundationsChallenge.lean line 170.
+    lean: Source23.parity_does_not_determine_thirteen
+    module: Solution
+    status: proved
+    note: The ordinary product is 12. Both 11 and 13 reverse its parity, so the stipulated parity
+      change does not determine 13. Lean checks the two distinct odd candidates.
+  - source: Original record and line references fc33a69f:11; fc33a69f:16. See FoundationsChallenge.lean
+      line 175.
+    lean: Source23.group_claim
+    module: Solution
+    status: proved
+    note: Addition remains associative. Choosing b=e(a)−a satisfies the displayed inverse equation
+      even though e(a) fails the identity test.
+  - source: Original record and line references fc33a69f:38. See FoundationsChallenge.lean line 182.
+    lean: Source23.rational_distance
+    module: Solution
+    status: proved
+    note: The ordinary distance between 1/2 and 3/2 is one. Its prescribed half is 1/2.
+  - source: Original record and line references 72bccdba:23; 72bccdba:29; 9570c94a:25; 9570c94a:31.
+      See FoundationsChallenge.lean line 187.
+    lean: Source23.disjoint_probability_ranges
+    module: Solution
+    status: proved
+    note: On four equally weighted outcomes let A={0} and B={0,1,2}. The union has three outcomes
+      and A has one. The proof claims unchanged membership probability. The witness refutes that step,
+      not the possibility of a union rule.
+  - source: Original record and line references 4bd9060f:19. See FoundationsChallenge.lean line 194.
+    lean: Source23.invalid_probability_band
+    module: Solution
+    status: proved
+    note: A probability centered at zero with radius one gives a band containing −1. The unrestricted
+      band is not always inside the probability domain.
+  - source: Original record and line references 84707e42:75. See FoundationsChallenge.lean line 199.
+    lean: Source23.lp_failure
+    module: Solution
+    status: proved
+    note: Maximizing x under −x≤0 is feasible but every candidate can be increased by one. A bound
+      on the right side is not a bound on all feasible points.
+  - source: Original record and line references 84707e42:21. See FoundationsChallenge.lean line 204.
+    lean: Source23.minimax_direction_failure
+    module: Solution
+    status: proved
+    note: With diagonal entries 1 and off-diagonal entries −1, the displayed row minimum of maxima
+      equals 1 and column maximum of minima equals −1. The stated direction fails even for any tolerance
+      below 2.
+  - source: Original record and line references 84707e42:37. See FoundationsChallenge.lean line 209.
+    lean: Source23.pure_nash_failure
+    module: Solution
+    status: proved
+    note: For the same two-by-two game every pure strategy pair admits a strict unilateral improvement.
+      The index pairs in the text do not describe probability mixtures.
+  - source: Original record and line references ec20cc12:40. See FoundationsChallenge.lean line 215.
+    lean: Source23.scalar_closure_failure
+    module: Solution
+    status: proved
+    note: The union of the two real coordinate axes is closed under multiplication by every scalar,
+      yet (1,0)+(0,1) lies outside the union. The stated test omits additive closure.
+  - source: Original record and line references 9e0fc218:35. See FoundationsChallenge.lean line 221.
+    lean: Source23.elastic_lines
+    module: Solution
+    status: proved
+    note: Take x=0 and x=c with c in [−1,1]. The choices 0 and 1 give a nonempty and an empty intersection
+      respectively. The source proposes no finite range of counts for coincident lines.
+  - source: Original record and line references 9e0fc218:41. See FoundationsChallenge.lean line 227.
+    lean: Source23.triangle_area_bounds
+    module: Solution
+    status: proved
+    note: The standard planar determinant for twice the area is bounded explicitly using the six coordinate
+      radii. This establishes bounded variation and does not assert sharp endpoints.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.
