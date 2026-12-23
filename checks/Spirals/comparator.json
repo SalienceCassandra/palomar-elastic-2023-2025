@@ -1,0 +1,38 @@
+{
+  "challenge_module": "SpiralsChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Archive.Cost.fiveNotSampled",
+    "Archive.Cost.liftDifference",
+    "Archive.Further.mayEndpoints",
+    "Archive.Further.depthRadius",
+    "Archive.Spiral.continuousLabels",
+    "Archive.Spiral.finiteEncodingImpossible",
+    "Archive.Spiral.equalRuntimes",
+    "Archive.Spiral.pitch",
+    "Archive.Spiral.radialDifference",
+    "Archive.Spiral.fixedAngularGap",
+    "Archive.Spiral.radialIntegral",
+    "Archive.Spiral.amplitudeDerivative",
+    "Archive.Spiral.triangleStep",
+    "Archive.Spiral.positiveResponse",
+    "Archive.Spiral.incorrectAntiderivative",
+    "Archive.Spiral.failedIncrementBound",
+    "Archive.Spiral.radialIsNotArc",
+    "Archive.Spiral.inverseFailure",
+    "Archive.Spiral.helixEnd",
+    "Archive.Spiral.vanishingRadius",
+    "Archive.Spiral.varianceCollision",
+    "Archive.Spiral.repeatedSample",
+    "Archive.Spiral.seriesDiverges",
+    "Archive.Spiral.invalidLambdaValue",
+    "Archive.Spiral.negativeLengthMass",
+    "Archive.Spiral.sampledTurnImpossible"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
