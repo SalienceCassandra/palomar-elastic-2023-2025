@@ -1,0 +1,30 @@
+{
+  "challenge_module": "SeriesChallenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Archive.November.affineLine",
+    "Archive.ElasticZeta.entireTest",
+    "Archive.ElasticZeta.lineValue",
+    "Archive.ElasticZeta.linePositive",
+    "Archive.ElasticZeta.positiveDoesNotMeanOne",
+    "Archive.ElasticZeta.stripZero",
+    "Archive.ElasticZeta.exponentSplit",
+    "Archive.ElasticZeta.noPoleAtOneForTwo",
+    "Archive.Further.diagonalLimit",
+    "Archive.Further.binomialMass",
+    "Archive.Further.noPeriodicBooths",
+    "Archive.Further.successorZeta",
+    "Archive.Further.shellOutside",
+    "Archive.Further.exponentMismatch",
+    "Archive.Further.regularAtOne",
+    "Archive.Further.positivityNotIdentity",
+    "Archive.Further.offLineZero",
+    "Archive.Further.gapTest"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

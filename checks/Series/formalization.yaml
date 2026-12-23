@@ -1,0 +1,266 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: Elastic Mathematics / transformed arguments, finite grids and generating functions
+  description: These checks distinguish the composition of zeta with a changed argument from stronger
+    claims about its zeros. The other results inspect finite lattice counts, a successor map, finite
+    shell supports and probability estimates.
+  authors:
+  - Cassandra Gustafson
+  responsible_maintainers:
+  - Cassandra Gustafson
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11M06
+sources:
+- title: Elastic Mathematics conversation and manuscript records for Series
+  location: Private archive of Cassandra Gustafson, 2024, 2025. See alignment for each record prefix
+    and source line, and declaration-map.csv for review entries.
+  type: other
+  relationship: adapts
+  note: Descriptive title for multiple private records. The archive includes pasted documents, assistant
+    drafts, code and retrieved text. Dates of retrieval may differ from composition dates. A message
+    role does not establish authorship of quoted content.
+related_formalizations:
+- id: Elastic-Archive-Lean.zip, private source review, 23 December 2026
+  relationship: builds-on
+  note: The 14 prior Lean modules supplied proof blocks for this development. The submitted Solution
+    preserves their statements and proofs. The current work groups them under audited challenge modules.
+    The declaration map lists original module names and block hashes. The archive review was retrospective.
+    It is separate from the 2023–2025 mathematical sources.
+status:
+  scope: The zero witnesses use preimages of classical trivial zeros. The successor result assumes
+    a natural-number index increasing at every step. No classical hypothesis on nontrivial zeta zeros,
+    prime distribution or limiting gap law is proved or refuted.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Archive.ElasticZeta.entireTest
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.ElasticZeta.lineValue
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.ElasticZeta.linePositive
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.ElasticZeta.positiveDoesNotMeanOne
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.ElasticZeta.stripZero
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.ElasticZeta.exponentSplit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.ElasticZeta.noPoleAtOneForTwo
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.November.affineLine
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.diagonalLimit
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.binomialMass
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.noPeriodicBooths
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.successorZeta
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.shellOutside
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.exponentMismatch
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.regularAtOne
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.positivityNotIdentity
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.offLineZero
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+  - declaration: Archive.Further.gapTest
+    file: Solution.lean
+    sorry_count: 0
+    comparator_config: checks/Series/comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: User-led conversations and recovered document text. Exact historical model versions
+      were not always recorded.
+    prompting_notes: Explore and test the proposed mathematical definitions. Archive messages include
+      contributions from the user and from language models.
+  - method: agent
+    models:
+    - OpenAI GPT-6
+    framework: OpenAI Codex
+    tool_setup: Lean 4.37.1, Mathlib v4.37.1, Lake Comparator and Python.
+    prompting_notes: Preserve each historical version separately. Translate individual mathematical
+      steps into Lean, check proofs and counterexamples, and report mismatches with the historical
+      text.
+  notes: Cassandra Gustafson directed the mathematical investigation through natural-language instructions.
+    OpenAI models supplied substantial mathematical text, statement extraction, Lean translations,
+    proof scripts, explanatory prose and packaging. The project attribution does not imply human authorship
+    of each passage.
+fidelity:
+  divergences: The zero witnesses use preimages of classical trivial zeros. The successor result assumes
+    a natural-number index increasing at every step. No classical hypothesis on nontrivial zeta zeros,
+    prime distribution or limiting gap law is proved or refuted. The mathematical statements originate
+    in model-assisted discussions and document extracts. A challenge states only the particular proposition
+    checked. A counterexample is evidence against the tested implication. Diagnostics and conditional
+    results retain explicit premises. No claim of originality or general validity of the full manuscripts
+    is made.
+review:
+  status: unchecked
+  notes: No independent human peer review or Palomar editorial decision is asserted. The original
+    source-to-Lean interpretation requires reader judgment.
+alignment:
+  statements:
+  - source: Original record and line references e627211b, lines 40 and 93. Auxiliary result for a
+      check of those excerpts. See SeriesChallenge.lean line 60.
+    lean: Archive.ElasticZeta.entireTest
+    module: Solution
+    status: proved
+    note: The witness polynomial is complex differentiable everywhere.
+  - source: Original record and line references e627211b, lines 40 and 93. Auxiliary result for a
+      check of those excerpts. See SeriesChallenge.lean line 64.
+    lean: Archive.ElasticZeta.lineValue
+    module: Solution
+    status: proved
+    note: The value of the witness polynomial on the specified line has a real closed form.
+  - source: Original record and line references e627211b:93. See SeriesChallenge.lean line 68.
+    lean: Archive.ElasticZeta.linePositive
+    module: Solution
+    status: proved
+    note: For φ(s)=1−144(s−1/2)² the value at 1/2+it is 1+144t², strictly positive and real for every
+      real t. This is a witness for testing the quantified claim.
+  - source: Original record and line references e627211b:97. See SeriesChallenge.lean line 73.
+    lean: Archive.ElasticZeta.positiveDoesNotMeanOne
+    module: Solution
+    status: proved
+    note: Positivity on the line does not imply equality to one. At 1/2+i the same admissible polynomial
+      equals 145. The statement at line 97 is an additional assumption. Its use as a consequence of
+      line 93 fails.
+  - source: Original record and line references e627211b:93. See SeriesChallenge.lean line 77.
+    lean: Archive.ElasticZeta.stripZero
+    module: Solution
+    status: proved
+    note: For the continued composite with the same entire φ, s=1/4 gives sφ(s)=−2 and ζ(−2)=0. This
+      refutes the claim about all zeros under line 93 alone. It uses a classical trivial zero. A separate
+      rule excluding such preimages or imposing the earlier informal stability condition is not tested.
+  - source: Original record and line references e627211b:79. See SeriesChallenge.lean line 83.
+    lean: Archive.ElasticZeta.exponentSplit
+    module: Solution
+    status: proved
+    note: The expression replaces (σ+it)φ(σ+it) by σφ(σ)+itφ(it). Evaluate the polynomial test function
+      at σ=1/2, t=1. The real parts differ.
+  - source: Original record and line references e627211b:57. See SeriesChallenge.lean line 89.
+    lean: Archive.ElasticZeta.noPoleAtOneForTwo
+    module: Solution
+    status: proved
+    note: Holomorphic φ alone allows the constant 2. Then the continued composite ζ(2s) is differentiable
+      at 1. Hence a simple pole at 1 is not guaranteed by the stated function class.
+  - source: Original record and line references 4f8fa82a:49. See SeriesChallenge.lean line 98.
+    lean: Archive.November.affineLine
+    module: Solution
+    status: proved
+    note: For nonzero real z, Re(1/2+bz)=1/2 exactly when Re(b)=0. The manuscript says clustering,
+      which allows approximate locations. This check does not disprove clustering.
+  - source: Original record and line references 2c0692b8:123. See SeriesChallenge.lean line 107.
+    lean: Archive.Further.diagonalLimit
+    module: Solution
+    status: proved
+    note: A single NE–SW diagonal of the specified 14×14 grid has at most 14 distinct cells. Lean
+      rules out 25 by projecting to rows.
+  - source: Original record and line references 2c0692b8:125. See SeriesChallenge.lean line 112.
+    lean: Archive.Further.binomialMass
+    module: Solution
+    status: proved
+    note: At n=25 and p=7/25 the mass of exactly 11 exceeds 23/100000. The entire upper tail is at
+      least this mass. Lean checks the exact integer comparison.
+  - source: Original record and line references 2c0692b8:138. See SeriesChallenge.lean line 117.
+    lean: Archive.Further.noPeriodicBooths
+    module: Solution
+    status: proved
+    note: Every positive iterate increases the booth number by its iteration count, so no periodic
+      points contribute.
+  - source: Original record and line references 2c0692b8:147. See SeriesChallenge.lean line 123.
+    lean: Archive.Further.successorZeta
+    module: Solution
+    status: proved
+    note: The stated successor has empty fixed-point sets. The defining exponential is identically
+      one, excluding the asserted pole. The Lean theorem checks the defining series with successor
+      indexing. A periodic boundary condition would constitute a different map.
+  - source: Original record and line references 395a98dc:26. See SeriesChallenge.lean line 130.
+    lean: Archive.Further.shellOutside
+    module: Solution
+    status: proved
+    note: For a bounded window on the stipulated fixed finite graph, Lean proves zero beyond all occupied
+      shells. A Li(r²) main term needs a different limiting setup. The check does not assert that
+      the spectral assumptions hold.
+  - source: Original record and line references 22b0c94f:79. See SeriesChallenge.lean line 136.
+    lean: Archive.Further.exponentMismatch
+    module: Solution
+    status: proved
+    note: With φ(s)=s and σ=t=1, the product is 2i and the split expression is zero. The exponent
+      identity fails.
+  - source: Original record and line references 22b0c94f:57. See SeriesChallenge.lean line 141.
+    lean: Archive.Further.regularAtOne
+    module: Solution
+    status: proved
+    note: The entire constant φ=2 gives ζ(2s), differentiable at one. This contradicts a simple pole
+      there.
+  - source: Original record and line references 22b0c94f:97. See SeriesChallenge.lean line 146.
+    lean: Archive.Further.positivityNotIdentity
+    module: Solution
+    status: proved
+    note: The proof replaces positivity by equality to one. The positive constant two refutes that
+      implication.
+  - source: Original record and line references 22b0c94f:93. See SeriesChallenge.lean line 150.
+    lean: Archive.Further.offLineZero
+    module: Solution
+    status: proved
+    note: The entire polynomial 1−(176/3)(s−1/2)² is positive on the line. At s=3/4 its modulated
+      argument is −2, a classical trivial zero. This concerns the modified function only.
+  - source: Original record and line references b3f9cc74:6. See SeriesChallenge.lean line 157.
+    lean: Archive.Further.gapTest
+    module: Solution
+    status: proved
+    note: No law relates the Gaussian-shaped function to random angular increments. The diagnostic
+      checks mean 2, variance 16 and a violating tail at 15 for equal weights on sixteen unit gaps
+      and one gap of 18. This tests sufficiency of the moment data alone.
+acknowledgements: Lean, Mathlib, Lake, Comparator, NanoDa, con-ron and Palomar contributors.
