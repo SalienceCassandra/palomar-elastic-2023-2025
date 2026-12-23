@@ -1,0 +1,66 @@
+name: Palomar full checks for 49e64a21
+on:
+  push:
+    branches: [palomar-check-49e64a21]
+    paths: [.github/workflows/palomar-nine.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.repository == 'SalienceCassandra/palomar-elastic-2023-2025'
+    name: Check ${{ matrix.group }}
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - group: Primary
+            rid: el49e6400001
+            config: comparator.json
+            metadata: formalization.yaml
+          - group: Coordinates
+            rid: el49e6400002
+            config: checks/Coordinates/comparator.json
+            metadata: checks/Coordinates/formalization.yaml
+          - group: Foundations
+            rid: el49e6400003
+            config: checks/Foundations/comparator.json
+            metadata: checks/Foundations/formalization.yaml
+          - group: Mappings
+            rid: el49e6400004
+            config: checks/Mappings/comparator.json
+            metadata: checks/Mappings/formalization.yaml
+          - group: Matrices
+            rid: el49e6400005
+            config: checks/Matrices/comparator.json
+            metadata: checks/Matrices/formalization.yaml
+          - group: PhysicalModels
+            rid: el49e6400006
+            config: checks/PhysicalModels/comparator.json
+            metadata: checks/PhysicalModels/formalization.yaml
+          - group: Rates
+            rid: el49e6400007
+            config: checks/Rates/comparator.json
+            metadata: checks/Rates/formalization.yaml
+          - group: Series
+            rid: el49e6400008
+            config: checks/Series/comparator.json
+            metadata: checks/Series/formalization.yaml
+          - group: Spirals
+            rid: el49e6400009
+            config: checks/Spirals/comparator.json
+            metadata: checks/Spirals/formalization.yaml
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@7bed2344ec58b90a2dd1e6afc738daaee4c937f5
+    with:
+      repository: SalienceCassandra/palomar-elastic-2023-2025
+      commit: "49e64a21ba22a6e1d0a3a91817bbea6b713c8577"
+      pipeline_commit: "7bed2344ec58b90a2dd1e6afc738daaee4c937f5"
+      request_id: ${{ matrix.rid }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"comparator_config_path":"${{ matrix.config }}",
+         "formalization_metadata_path":"${{ matrix.metadata }}",
+         "authorization_relationship":"I am a responsible author or maintainer"}
